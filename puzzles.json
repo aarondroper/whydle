@@ -7688,6 +7688,132 @@
         }
       ],
       "number": 59
+    },
+    {
+      "id": "d2bbc3629f1f",
+      "category": "Companies",
+      "items": [
+        {
+          "label": "Adobe",
+          "qid": "Q11463",
+          "url": "https://www.wikidata.org/wiki/Q11463"
+        },
+        {
+          "label": "Hewlett-Packard",
+          "qid": "Q80978",
+          "url": "https://www.wikidata.org/wiki/Q80978"
+        },
+        {
+          "label": "Tesla",
+          "qid": "Q478214",
+          "url": "https://www.wikidata.org/wiki/Q478214"
+        },
+        {
+          "label": "Ford Motor Company",
+          "qid": "Q44294",
+          "url": "https://www.wikidata.org/wiki/Q44294"
+        },
+        {
+          "label": "IBM",
+          "qid": "Q37156",
+          "url": "https://www.wikidata.org/wiki/Q37156"
+        }
+      ],
+      "answer": "employees",
+      "options": [
+        {
+          "key": "market_cap",
+          "label": "Market value (US$)",
+          "values": [
+            "$253B",
+            "$29B",
+            "$904B",
+            "$40.5B",
+            "$282B"
+          ],
+          "ranks": [
+            3,
+            1,
+            5,
+            2,
+            4
+          ]
+        },
+        {
+          "key": "employees",
+          "label": "Number of employees",
+          "values": [
+            "25,988",
+            "48,000",
+            "140,473",
+            "186,000",
+            "352,600"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "hq_latitude",
+          "label": "How far north its headquarters are (from the equator)",
+          "values": [
+            "37.3° N",
+            "37.4° N",
+            "30.3° N",
+            "42.3° N",
+            "41.1° N"
+          ],
+          "ranks": [
+            2,
+            3,
+            1,
+            5,
+            4
+          ],
+          "hint": "Places south of the equator count as below zero"
+        },
+        {
+          "key": "net_income",
+          "label": "Profit (US$)",
+          "values": [
+            "$4.76B",
+            "$2.78B",
+            "$3.79B",
+            "$4.35B",
+            "$6.02B"
+          ],
+          "ranks": [
+            4,
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "key": "founded_year",
+          "label": "Year founded",
+          "values": [
+            "1982",
+            "1939",
+            "2003",
+            "1903",
+            "1911"
+          ],
+          "ranks": [
+            4,
+            3,
+            5,
+            1,
+            2
+          ]
+        }
+      ],
+      "number": 60
     }
   ]
 }
