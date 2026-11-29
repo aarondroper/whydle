@@ -7814,6 +7814,132 @@
         }
       ],
       "number": 60
+    },
+    {
+      "id": "9175f7381fb1",
+      "category": "US presidents",
+      "items": [
+        {
+          "label": "James A. Garfield",
+          "qid": "Q34597",
+          "url": "https://www.wikidata.org/wiki/Q34597"
+        },
+        {
+          "label": "Theodore Roosevelt",
+          "qid": "Q33866",
+          "url": "https://www.wikidata.org/wiki/Q33866"
+        },
+        {
+          "label": "James Buchanan",
+          "qid": "Q12325",
+          "url": "https://www.wikidata.org/wiki/Q12325"
+        },
+        {
+          "label": "Herbert Hoover",
+          "qid": "Q35236",
+          "url": "https://www.wikidata.org/wiki/Q35236"
+        },
+        {
+          "label": "Jimmy Carter",
+          "qid": "Q23685",
+          "url": "https://www.wikidata.org/wiki/Q23685"
+        }
+      ],
+      "answer": "age_at_death",
+      "options": [
+        {
+          "key": "age_at_death",
+          "label": "Age at death",
+          "values": [
+            "49 years",
+            "60 years",
+            "77 years",
+            "90 years",
+            "100 years"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "birth_longitude",
+          "label": "How far east they were born (from the prime meridian)",
+          "values": [
+            "81.4° W",
+            "74.0° W",
+            "78.0° W",
+            "91.3° W",
+            "84.4° W"
+          ],
+          "ranks": [
+            3,
+            5,
+            4,
+            1,
+            2
+          ],
+          "hint": "The prime meridian runs through London; places west of it count as below zero"
+        },
+        {
+          "key": "children",
+          "label": "Number of children",
+          "values": [
+            "7",
+            "6",
+            "1",
+            "2",
+            "4"
+          ],
+          "ranks": [
+            5,
+            4,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "key": "death_year",
+          "label": "Year died",
+          "values": [
+            "1881",
+            "1919",
+            "1868",
+            "1964",
+            "2024"
+          ],
+          "ranks": [
+            2,
+            3,
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "age_took_office",
+          "label": "Age when they first took office",
+          "values": [
+            "49 years",
+            "42 years",
+            "65 years",
+            "54 years",
+            "52 years"
+          ],
+          "ranks": [
+            2,
+            1,
+            5,
+            4,
+            3
+          ]
+        }
+      ],
+      "number": 61
     }
   ]
 }
