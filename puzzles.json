@@ -8067,6 +8067,153 @@
         }
       ],
       "number": 62
+    },
+    {
+      "id": "47002bfc57cb",
+      "category": "Animals",
+      "items": [
+        {
+          "label": "Guinea pig",
+          "qid": "Q79803",
+          "url": "https://www.wikidata.org/wiki/Q79803"
+        },
+        {
+          "label": "Canada goose",
+          "qid": "Q26733",
+          "url": "https://www.wikidata.org/wiki/Q26733"
+        },
+        {
+          "label": "Goat",
+          "qid": "Q45320358",
+          "url": "https://www.wikidata.org/wiki/Q45320358"
+        },
+        {
+          "label": "Leatherback turtle",
+          "qid": "Q120043",
+          "url": "https://www.wikidata.org/wiki/Q120043"
+        },
+        {
+          "label": "Asian elephant",
+          "qid": "Q133006",
+          "url": "https://www.wikidata.org/wiki/Q133006"
+        }
+      ],
+      "answer": "weight",
+      "options": [
+        {
+          "key": "weight",
+          "label": "Adult weight",
+          "values": [
+            "728 g",
+            "3.2 kg",
+            "61 kg",
+            "420 kg",
+            "3.18 tonnes"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "source": {
+            "note": "AnAge Build 15, Human Ageing Genomic Resources (CC BY 3.0)",
+            "url": "https://genomics.senescence.info/species/entry.php?species=Cavia_porcellus"
+          }
+        },
+        {
+          "key": "max_lifespan",
+          "label": "Longest recorded lifespan",
+          "values": [
+            "12 years",
+            "42 years",
+            "21 years",
+            "30 years",
+            "80 years"
+          ],
+          "ranks": [
+            1,
+            4,
+            2,
+            3,
+            5
+          ],
+          "source": {
+            "note": "AnAge Build 15, Human Ageing Genomic Resources (CC BY 3.0)",
+            "url": "https://genomics.senescence.info/species/entry.php?species=Cavia_porcellus"
+          }
+        },
+        {
+          "key": "litter_size",
+          "label": "Babies per litter or clutch (average)",
+          "values": [
+            "3.8",
+            "5",
+            "1.5",
+            "105",
+            "1"
+          ],
+          "ranks": [
+            3,
+            4,
+            2,
+            5,
+            1
+          ],
+          "hint": "How many are born, or eggs laid, at one time",
+          "source": {
+            "note": "AnAge Build 15, Human Ageing Genomic Resources (CC BY 3.0)",
+            "url": "https://genomics.senescence.info/species/entry.php?species=Cavia_porcellus"
+          }
+        },
+        {
+          "key": "maturity",
+          "label": "Age females can first breed",
+          "values": [
+            "0.2 years",
+            "2 years",
+            "1.1 years",
+            "13 years",
+            "9 years"
+          ],
+          "ranks": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ],
+          "source": {
+            "note": "AnAge Build 15, Human Ageing Genomic Resources (CC BY 3.0)",
+            "url": "https://genomics.senescence.info/species/entry.php?species=Cavia_porcellus"
+          }
+        },
+        {
+          "key": "gestation",
+          "label": "Time from pregnancy (or egg) to birth",
+          "values": [
+            "68 days",
+            "26 days",
+            "155 days",
+            "60 days",
+            "644 days"
+          ],
+          "ranks": [
+            3,
+            1,
+            4,
+            2,
+            5
+          ],
+          "hint": "Days pregnant, or days an egg takes to hatch",
+          "source": {
+            "note": "AnAge Build 15, Human Ageing Genomic Resources (CC BY 3.0)",
+            "url": "https://genomics.senescence.info/species/entry.php?species=Cavia_porcellus"
+          }
+        }
+      ],
+      "number": 63
     }
   ]
 }
