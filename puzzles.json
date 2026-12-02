@@ -8214,6 +8214,133 @@
         }
       ],
       "number": 63
+    },
+    {
+      "id": "90fa27ba36f5",
+      "category": "Cities",
+      "items": [
+        {
+          "label": "Los Angeles",
+          "qid": "Q65",
+          "url": "https://www.wikidata.org/wiki/Q65"
+        },
+        {
+          "label": "Buenos Aires",
+          "qid": "Q1486",
+          "url": "https://www.wikidata.org/wiki/Q1486"
+        },
+        {
+          "label": "Athens",
+          "qid": "Q1524",
+          "url": "https://www.wikidata.org/wiki/Q1524"
+        },
+        {
+          "label": "Delhi",
+          "qid": "Q1353",
+          "url": "https://www.wikidata.org/wiki/Q1353"
+        },
+        {
+          "label": "Seoul",
+          "qid": "Q8684",
+          "url": "https://www.wikidata.org/wiki/Q8684"
+        }
+      ],
+      "answer": "longitude",
+      "options": [
+        {
+          "key": "population",
+          "label": "Population",
+          "values": [
+            "3.9M",
+            "3.12M",
+            "643,452",
+            "26.5M",
+            "9.67M"
+          ],
+          "ranks": [
+            3,
+            2,
+            1,
+            5,
+            4
+          ]
+        },
+        {
+          "key": "latitude",
+          "label": "How far north (from the equator)",
+          "values": [
+            "34.1° N",
+            "34.6° S",
+            "38.0° N",
+            "28.7° N",
+            "37.6° N"
+          ],
+          "ranks": [
+            3,
+            1,
+            5,
+            2,
+            4
+          ],
+          "hint": "Places south of the equator count as below zero"
+        },
+        {
+          "key": "elevation",
+          "label": "Elevation",
+          "values": [
+            "106 m",
+            "25 m",
+            "74 m",
+            "221 m",
+            "38 m"
+          ],
+          "ranks": [
+            4,
+            1,
+            3,
+            5,
+            2
+          ]
+        },
+        {
+          "key": "country_population",
+          "label": "Population of its country",
+          "values": [
+            "340M",
+            "47.3M",
+            "10.5M",
+            "1.33B",
+            "51.5M"
+          ],
+          "ranks": [
+            4,
+            2,
+            1,
+            5,
+            3
+          ]
+        },
+        {
+          "key": "longitude",
+          "label": "How far east (from the prime meridian)",
+          "values": [
+            "118.2° W",
+            "58.4° W",
+            "23.7° E",
+            "77.2° E",
+            "127.0° E"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "hint": "The prime meridian runs through London; places west of it count as below zero"
+        }
+      ],
+      "number": 64
     }
   ]
 }
