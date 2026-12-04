@@ -8469,6 +8469,151 @@
         }
       ],
       "number": 65
+    },
+    {
+      "id": "4e20dd8bd03e",
+      "category": "Wars",
+      "items": [
+        {
+          "label": "Iran–Iraq War",
+          "qid": "Q82664",
+          "url": "https://www.wikidata.org/wiki/Q82664"
+        },
+        {
+          "label": "Yom Kippur War",
+          "qid": "Q49100",
+          "url": "https://www.wikidata.org/wiki/Q49100"
+        },
+        {
+          "label": "Austro-Prussian War",
+          "qid": "Q153650",
+          "url": "https://www.wikidata.org/wiki/Q153650"
+        },
+        {
+          "label": "Korean War",
+          "qid": "Q8663",
+          "url": "https://www.wikidata.org/wiki/Q8663"
+        },
+        {
+          "label": "World War II",
+          "qid": "Q362",
+          "url": "https://www.wikidata.org/wiki/Q362"
+        }
+      ],
+      "answer": "countries",
+      "options": [
+        {
+          "key": "countries",
+          "label": "Countries that fought",
+          "values": [
+            "2",
+            "6",
+            "11",
+            "16",
+            "25"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "source": {
+            "note": "Correlates of War, Inter-State War Data v4.0 (Sarkees & Wayman 2010)",
+            "url": "https://correlatesofwar.org/data-sets/cow-war/"
+          }
+        },
+        {
+          "key": "duration",
+          "label": "How long it lasted",
+          "values": [
+            "7.91 years",
+            "18 days",
+            "41 days",
+            "3.09 years",
+            "5.95 years"
+          ],
+          "ranks": [
+            5,
+            1,
+            2,
+            3,
+            4
+          ],
+          "source": {
+            "note": "Correlates of War, Inter-State War Data v4.0 (Sarkees & Wayman 2010)",
+            "url": "https://correlatesofwar.org/data-sets/cow-war/"
+          }
+        },
+        {
+          "key": "start_year",
+          "label": "Year it began",
+          "values": [
+            "1980",
+            "1973",
+            "1866",
+            "1950",
+            "1939"
+          ],
+          "ranks": [
+            5,
+            4,
+            1,
+            3,
+            2
+          ],
+          "source": {
+            "note": "Correlates of War, Inter-State War Data v4.0 (Sarkees & Wayman 2010)",
+            "url": "https://correlatesofwar.org/data-sets/cow-war/"
+          }
+        },
+        {
+          "key": "battle_deaths",
+          "label": "Military battle deaths",
+          "values": [
+            "1.25M",
+            "14,439",
+            "44,100",
+            "910,084",
+            "16.6M"
+          ],
+          "ranks": [
+            4,
+            1,
+            2,
+            3,
+            5
+          ],
+          "source": {
+            "note": "Correlates of War, Inter-State War Data v4.0 (Sarkees & Wayman 2010)",
+            "url": "https://correlatesofwar.org/data-sets/cow-war/"
+          }
+        },
+        {
+          "key": "end_year",
+          "label": "Year it ended",
+          "values": [
+            "1988",
+            "1973",
+            "1866",
+            "1953",
+            "1945"
+          ],
+          "ranks": [
+            5,
+            4,
+            1,
+            3,
+            2
+          ],
+          "source": {
+            "note": "Correlates of War, Inter-State War Data v4.0 (Sarkees & Wayman 2010)",
+            "url": "https://correlatesofwar.org/data-sets/cow-war/"
+          }
+        }
+      ],
+      "number": 66
     }
   ]
 }
