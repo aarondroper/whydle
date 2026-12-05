@@ -8614,6 +8614,133 @@
         }
       ],
       "number": 66
+    },
+    {
+      "id": "7f5094f88076",
+      "category": "US states",
+      "items": [
+        {
+          "label": "Florida",
+          "qid": "Q812",
+          "url": "https://www.wikidata.org/wiki/Q812"
+        },
+        {
+          "label": "Arizona",
+          "qid": "Q816",
+          "url": "https://www.wikidata.org/wiki/Q816"
+        },
+        {
+          "label": "Delaware",
+          "qid": "Q1393",
+          "url": "https://www.wikidata.org/wiki/Q1393"
+        },
+        {
+          "label": "Maine",
+          "qid": "Q724",
+          "url": "https://www.wikidata.org/wiki/Q724"
+        },
+        {
+          "label": "Alaska",
+          "qid": "Q797",
+          "url": "https://www.wikidata.org/wiki/Q797"
+        }
+      ],
+      "answer": "latitude",
+      "options": [
+        {
+          "key": "density",
+          "label": "Population density",
+          "values": [
+            "126 per km²",
+            "24 per km²",
+            "153 per km²",
+            "15 per km²",
+            "0.427 per km²"
+          ],
+          "ranks": [
+            4,
+            3,
+            5,
+            2,
+            1
+          ]
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "values": [
+            "21.5M",
+            "7.15M",
+            "989,948",
+            "1.36M",
+            "733,391"
+          ],
+          "ranks": [
+            5,
+            4,
+            2,
+            3,
+            1
+          ]
+        },
+        {
+          "key": "longitude",
+          "label": "How far east (from the prime meridian)",
+          "values": [
+            "81.6° W",
+            "111.7° W",
+            "75.5° W",
+            "69.0° W",
+            "150.0° W"
+          ],
+          "ranks": [
+            3,
+            2,
+            4,
+            5,
+            1
+          ],
+          "hint": "The prime meridian runs through London; places west of it count as below zero"
+        },
+        {
+          "key": "highest_point",
+          "label": "Height of its highest point",
+          "values": [
+            "105 m",
+            "3,847 m",
+            "137 m",
+            "1,606 m",
+            "6,190 m"
+          ],
+          "ranks": [
+            1,
+            4,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "key": "latitude",
+          "label": "How far north (from the equator)",
+          "values": [
+            "28.1° N",
+            "34.3° N",
+            "39.0° N",
+            "45.5° N",
+            "64.0° N"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "hint": "Places south of the equator count as below zero"
+        }
+      ],
+      "number": 67
     }
   ]
 }
