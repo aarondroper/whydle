@@ -8741,6 +8741,151 @@
         }
       ],
       "number": 67
+    },
+    {
+      "id": "f9353df31e2a",
+      "category": "Fruit & veg",
+      "items": [
+        {
+          "label": "Fig",
+          "qid": "Q2746643",
+          "url": "https://www.wikidata.org/wiki/Q2746643"
+        },
+        {
+          "label": "Nectarine",
+          "qid": "Q841156",
+          "url": "https://www.wikidata.org/wiki/Q841156"
+        },
+        {
+          "label": "Radish",
+          "qid": "Q33669098",
+          "url": "https://www.wikidata.org/wiki/Q33669098"
+        },
+        {
+          "label": "Pineapple",
+          "qid": "Q10817602",
+          "url": "https://www.wikidata.org/wiki/Q10817602"
+        },
+        {
+          "label": "Guava",
+          "qid": "Q3181909",
+          "url": "https://www.wikidata.org/wiki/Q3181909"
+        }
+      ],
+      "answer": "vitamin_c",
+      "options": [
+        {
+          "key": "vitamin_c",
+          "label": "Vitamin C per 100 g",
+          "values": [
+            "2 mg",
+            "5.4 mg",
+            "14.8 mg",
+            "47.8 mg",
+            "228 mg"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "source": {
+            "note": "USDA FoodData Central, SR Legacy (public domain)",
+            "url": "https://fdc.nal.usda.gov/food-details/173021/nutrients"
+          }
+        },
+        {
+          "key": "potassium",
+          "label": "Potassium per 100 g",
+          "values": [
+            "232 mg",
+            "201 mg",
+            "233 mg",
+            "109 mg",
+            "417 mg"
+          ],
+          "ranks": [
+            3,
+            2,
+            4,
+            1,
+            5
+          ],
+          "source": {
+            "note": "USDA FoodData Central, SR Legacy (public domain)",
+            "url": "https://fdc.nal.usda.gov/food-details/173021/nutrients"
+          }
+        },
+        {
+          "key": "fibre",
+          "label": "Fibre per 100 g",
+          "values": [
+            "2.9 g",
+            "1.7 g",
+            "1.6 g",
+            "1.4 g",
+            "5.4 g"
+          ],
+          "ranks": [
+            4,
+            3,
+            2,
+            1,
+            5
+          ],
+          "source": {
+            "note": "USDA FoodData Central, SR Legacy (public domain)",
+            "url": "https://fdc.nal.usda.gov/food-details/173021/nutrients"
+          }
+        },
+        {
+          "key": "calories",
+          "label": "Calories per 100 g",
+          "values": [
+            "74 kcal",
+            "44 kcal",
+            "16 kcal",
+            "50 kcal",
+            "68 kcal"
+          ],
+          "ranks": [
+            5,
+            2,
+            1,
+            3,
+            4
+          ],
+          "source": {
+            "note": "USDA FoodData Central, SR Legacy (public domain)",
+            "url": "https://fdc.nal.usda.gov/food-details/173021/nutrients"
+          }
+        },
+        {
+          "key": "water",
+          "label": "Water content per 100 g",
+          "values": [
+            "79.1 g",
+            "87.6 g",
+            "95.3 g",
+            "86 g",
+            "80.8 g"
+          ],
+          "ranks": [
+            1,
+            4,
+            5,
+            3,
+            2
+          ],
+          "source": {
+            "note": "USDA FoodData Central, SR Legacy (public domain)",
+            "url": "https://fdc.nal.usda.gov/food-details/173021/nutrients"
+          }
+        }
+      ],
+      "number": 68
     }
   ]
 }
