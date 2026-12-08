@@ -9013,6 +9013,133 @@
         }
       ],
       "number": 69
+    },
+    {
+      "id": "fe6cab5c0682",
+      "category": "Lakes",
+      "items": [
+        {
+          "label": "Lake Zurich",
+          "qid": "Q14407",
+          "url": "https://www.wikidata.org/wiki/Q14407"
+        },
+        {
+          "label": "Kati Thanda–Lake Eyre",
+          "qid": "Q179970",
+          "url": "https://www.wikidata.org/wiki/Q179970"
+        },
+        {
+          "label": "Lake Winnipeg",
+          "qid": "Q3272",
+          "url": "https://www.wikidata.org/wiki/Q3272"
+        },
+        {
+          "label": "Issyk-Kul",
+          "qid": "Q42191",
+          "url": "https://www.wikidata.org/wiki/Q42191"
+        },
+        {
+          "label": "Lake Baikal",
+          "qid": "Q5513",
+          "url": "https://www.wikidata.org/wiki/Q5513"
+        }
+      ],
+      "answer": "volume",
+      "options": [
+        {
+          "key": "latitude",
+          "label": "How far north (from the equator)",
+          "values": [
+            "47.2° N",
+            "28.7° S",
+            "52.1° N",
+            "42.4° N",
+            "53.3° N"
+          ],
+          "ranks": [
+            3,
+            1,
+            4,
+            2,
+            5
+          ],
+          "hint": "Places south of the equator count as below zero"
+        },
+        {
+          "key": "volume",
+          "label": "Volume of water",
+          "values": [
+            "3.9 km³",
+            "30.1 km³",
+            "294 km³",
+            "1,738 km³",
+            "23,615 km³"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "longitude",
+          "label": "How far east (from the prime meridian)",
+          "values": [
+            "8.7° E",
+            "137.2° E",
+            "97.3° W",
+            "77.3° E",
+            "108.0° E"
+          ],
+          "ranks": [
+            2,
+            5,
+            1,
+            3,
+            4
+          ],
+          "hint": "The prime meridian runs through London; places west of it count as below zero"
+        },
+        {
+          "key": "area",
+          "label": "Area",
+          "values": [
+            "88.7 km²",
+            "9,300 km²",
+            "24,400 km²",
+            "6,236 km²",
+            "31,722 km²"
+          ],
+          "ranks": [
+            1,
+            3,
+            4,
+            2,
+            5
+          ]
+        },
+        {
+          "key": "elevation",
+          "label": "Surface elevation",
+          "values": [
+            "406 m",
+            "-15 m",
+            "217 m",
+            "1,606 m",
+            "456 m"
+          ],
+          "ranks": [
+            3,
+            1,
+            2,
+            5,
+            4
+          ]
+        }
+      ],
+      "number": 70
     }
   ]
 }
