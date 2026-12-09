@@ -9140,6 +9140,131 @@
         }
       ],
       "number": 70
+    },
+    {
+      "id": "bcfd47150a69",
+      "category": "Novels",
+      "items": [
+        {
+          "label": "Emma",
+          "qid": "Q223880",
+          "url": "https://www.wikidata.org/wiki/Q223880"
+        },
+        {
+          "label": "Treasure Island",
+          "qid": "Q185118",
+          "url": "https://www.wikidata.org/wiki/Q185118"
+        },
+        {
+          "label": "Anna Karenina",
+          "qid": "Q147787",
+          "url": "https://www.wikidata.org/wiki/Q147787"
+        },
+        {
+          "label": "Nineteen Eighty-Four",
+          "qid": "Q208460",
+          "url": "https://www.wikidata.org/wiki/Q208460"
+        },
+        {
+          "label": "The Grapes of Wrath",
+          "qid": "Q215983",
+          "url": "https://www.wikidata.org/wiki/Q215983"
+        }
+      ],
+      "answer": "author_death_year",
+      "options": [
+        {
+          "key": "author_lifespan",
+          "label": "How long the author lived",
+          "values": [
+            "41 years",
+            "44 years",
+            "82 years",
+            "46 years",
+            "66 years"
+          ],
+          "ranks": [
+            1,
+            2,
+            5,
+            3,
+            4
+          ]
+        },
+        {
+          "key": "author_birth_year",
+          "label": "Year the author was born",
+          "values": [
+            "1775",
+            "1850",
+            "1828",
+            "1903",
+            "1902"
+          ],
+          "ranks": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ]
+        },
+        {
+          "key": "author_age",
+          "label": "Author's age when it came out",
+          "values": [
+            "40 years",
+            "33 years",
+            "49 years",
+            "46 years",
+            "37 years"
+          ],
+          "ranks": [
+            3,
+            1,
+            5,
+            4,
+            2
+          ]
+        },
+        {
+          "key": "author_death_year",
+          "label": "Year the author died",
+          "values": [
+            "1817",
+            "1894",
+            "1910",
+            "1950",
+            "1968"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "published_year",
+          "label": "Year published",
+          "values": [
+            "1815",
+            "1883",
+            "1877",
+            "1949",
+            "1939"
+          ],
+          "ranks": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ]
+        }
+      ],
+      "number": 71
     }
   ]
 }
