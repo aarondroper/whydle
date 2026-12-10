@@ -9265,6 +9265,131 @@
         }
       ],
       "number": 71
+    },
+    {
+      "id": "d6442ad23a2e",
+      "category": "Paintings",
+      "items": [
+        {
+          "label": "The Anatomy Lesson of Dr. Nicolaes Tulp",
+          "qid": "Q661378",
+          "url": "https://www.wikidata.org/wiki/Q661378"
+        },
+        {
+          "label": "The Starry Night",
+          "qid": "Q45585",
+          "url": "https://www.wikidata.org/wiki/Q45585"
+        },
+        {
+          "label": "L'Origine du monde",
+          "qid": "Q334138",
+          "url": "https://www.wikidata.org/wiki/Q334138"
+        },
+        {
+          "label": "Las Meninas",
+          "qid": "Q208758",
+          "url": "https://www.wikidata.org/wiki/Q208758"
+        },
+        {
+          "label": "The Third of May 1808",
+          "qid": "Q1091086",
+          "url": "https://www.wikidata.org/wiki/Q1091086"
+        }
+      ],
+      "answer": "artist_age",
+      "options": [
+        {
+          "key": "artist_birth_year",
+          "label": "Artist's birth year",
+          "values": [
+            "1606",
+            "1853",
+            "1819",
+            "1599",
+            "1746"
+          ],
+          "ranks": [
+            2,
+            5,
+            4,
+            1,
+            3
+          ]
+        },
+        {
+          "key": "painted_year",
+          "label": "Year painted",
+          "values": [
+            "1632",
+            "1889",
+            "1866",
+            "1656",
+            "1814"
+          ],
+          "ranks": [
+            1,
+            5,
+            4,
+            2,
+            3
+          ]
+        },
+        {
+          "key": "height",
+          "label": "Height",
+          "values": [
+            "1.7 m",
+            "73.7 cm",
+            "46 cm",
+            "3.18 m",
+            "2.68 m"
+          ],
+          "ranks": [
+            3,
+            2,
+            1,
+            5,
+            4
+          ]
+        },
+        {
+          "key": "width",
+          "label": "Width",
+          "values": [
+            "2.17 m",
+            "92.1 cm",
+            "55 cm",
+            "2.76 m",
+            "3.47 m"
+          ],
+          "ranks": [
+            3,
+            2,
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "artist_age",
+          "label": "Artist's age when they painted it",
+          "values": [
+            "26 years",
+            "36 years",
+            "47 years",
+            "57 years",
+            "68 years"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "number": 72
     }
   ]
 }
