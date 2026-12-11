@@ -9390,6 +9390,132 @@
         }
       ],
       "number": 72
+    },
+    {
+      "id": "697fb335149f",
+      "category": "Countries",
+      "items": [
+        {
+          "label": "Norway",
+          "qid": "Q20",
+          "url": "https://www.wikidata.org/wiki/Q20"
+        },
+        {
+          "label": "Thailand",
+          "qid": "Q869",
+          "url": "https://www.wikidata.org/wiki/Q869"
+        },
+        {
+          "label": "Israel",
+          "qid": "Q801",
+          "url": "https://www.wikidata.org/wiki/Q801"
+        },
+        {
+          "label": "Bangladesh",
+          "qid": "Q902",
+          "url": "https://www.wikidata.org/wiki/Q902"
+        },
+        {
+          "label": "Singapore",
+          "qid": "Q334",
+          "url": "https://www.wikidata.org/wiki/Q334"
+        }
+      ],
+      "answer": "density",
+      "options": [
+        {
+          "key": "population",
+          "label": "Population",
+          "values": [
+            "5.63M",
+            "66.2M",
+            "9.84M",
+            "171M",
+            "5.87M"
+          ],
+          "ranks": [
+            1,
+            4,
+            3,
+            5,
+            2
+          ]
+        },
+        {
+          "key": "density",
+          "label": "Population density",
+          "values": [
+            "15 per km²",
+            "129 per km²",
+            "474 per km²",
+            "1,162 per km²",
+            "8,158 per km²"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "highest_point",
+          "label": "Height of its highest point",
+          "values": [
+            "2,469 m",
+            "2,565 m",
+            "1,208 m",
+            "1,054 m",
+            "164 m"
+          ],
+          "ranks": [
+            4,
+            5,
+            3,
+            2,
+            1
+          ]
+        },
+        {
+          "key": "longitude",
+          "label": "How far east (from the prime meridian)",
+          "values": [
+            "10.7° E",
+            "101.0° E",
+            "35.0° E",
+            "89.9° E",
+            "103.8° E"
+          ],
+          "ranks": [
+            1,
+            4,
+            2,
+            3,
+            5
+          ],
+          "hint": "The prime meridian runs through London; places west of it count as below zero"
+        },
+        {
+          "key": "area",
+          "label": "Area",
+          "values": [
+            "385,207 km²",
+            "513,120 km²",
+            "20,770 km²",
+            "147,570 km²",
+            "719 km²"
+          ],
+          "ranks": [
+            4,
+            5,
+            2,
+            3,
+            1
+          ]
+        }
+      ],
+      "number": 73
     }
   ]
 }
