@@ -9516,6 +9516,145 @@
         }
       ],
       "number": 73
+    },
+    {
+      "id": "fe446cfed919",
+      "category": "Summer Olympics",
+      "items": [
+        {
+          "label": "Amsterdam 1928",
+          "qid": "Q8138",
+          "url": "https://www.wikidata.org/wiki/Q8138"
+        },
+        {
+          "label": "London 1948",
+          "qid": "Q8403",
+          "url": "https://www.wikidata.org/wiki/Q8403"
+        },
+        {
+          "label": "Paris 1900",
+          "qid": "Q8088",
+          "url": "https://www.wikidata.org/wiki/Q8088"
+        },
+        {
+          "label": "Los Angeles 1984",
+          "qid": "Q8456",
+          "url": "https://www.wikidata.org/wiki/Q8456"
+        },
+        {
+          "label": "Beijing 2008",
+          "qid": "Q8567",
+          "url": "https://www.wikidata.org/wiki/Q8567"
+        }
+      ],
+      "answer": "sports",
+      "options": [
+        {
+          "key": "nations",
+          "label": "Number of nations taking part",
+          "values": [
+            "46",
+            "59",
+            "26",
+            "140",
+            "204"
+          ],
+          "ranks": [
+            2,
+            3,
+            1,
+            4,
+            5
+          ],
+          "source": {
+            "note": "Wikipedia, Summer Olympic Games (editions table; IOC figures)",
+            "url": "https://en.wikipedia.org/w/index.php?title=Summer_Olympic_Games&oldid=1373247608"
+          }
+        },
+        {
+          "key": "events",
+          "label": "Number of medal events",
+          "values": [
+            "109",
+            "136",
+            "95",
+            "221",
+            "302"
+          ],
+          "ranks": [
+            2,
+            3,
+            1,
+            4,
+            5
+          ],
+          "source": {
+            "note": "Wikipedia, Summer Olympic Games (editions table; IOC figures)",
+            "url": "https://en.wikipedia.org/w/index.php?title=Summer_Olympic_Games&oldid=1373247608"
+          }
+        },
+        {
+          "key": "host_latitude",
+          "label": "How far north the host city is (from the equator)",
+          "values": [
+            "52.4° N",
+            "51.5° N",
+            "48.9° N",
+            "34.0° N",
+            "39.9° N"
+          ],
+          "ranks": [
+            5,
+            4,
+            3,
+            1,
+            2
+          ],
+          "hint": "Places south of the equator count as below zero"
+        },
+        {
+          "key": "sports",
+          "label": "Number of sports",
+          "values": [
+            "14",
+            "17",
+            "19",
+            "21",
+            "28"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "source": {
+            "note": "Wikipedia, Summer Olympic Games (editions table; IOC figures)",
+            "url": "https://en.wikipedia.org/w/index.php?title=Summer_Olympic_Games&oldid=1373247608"
+          }
+        },
+        {
+          "key": "host_longitude",
+          "label": "How far east the host city is (from the prime meridian)",
+          "values": [
+            "4.9° E",
+            "0.1° W",
+            "2.4° E",
+            "118.3° W",
+            "116.4° E"
+          ],
+          "ranks": [
+            4,
+            2,
+            3,
+            1,
+            5
+          ],
+          "hint": "The prime meridian runs through London; places west of it count as below zero"
+        }
+      ],
+      "number": 74
     }
   ]
 }
