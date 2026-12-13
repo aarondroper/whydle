@@ -9655,6 +9655,131 @@
         }
       ],
       "number": 74
+    },
+    {
+      "id": "2ec5e3ee5299",
+      "category": "Films",
+      "items": [
+        {
+          "label": "Some Like It Hot",
+          "qid": "Q190086",
+          "url": "https://www.wikidata.org/wiki/Q190086"
+        },
+        {
+          "label": "Lawrence of Arabia",
+          "qid": "Q228186",
+          "url": "https://www.wikidata.org/wiki/Q228186"
+        },
+        {
+          "label": "12 Years a Slave",
+          "qid": "Q3023357",
+          "url": "https://www.wikidata.org/wiki/Q3023357"
+        },
+        {
+          "label": "Gone with the Wind",
+          "qid": "Q2875",
+          "url": "https://www.wikidata.org/wiki/Q2875"
+        },
+        {
+          "label": "Star Wars: Episode III – Revenge of the Sith",
+          "qid": "Q42051",
+          "url": "https://www.wikidata.org/wiki/Q42051"
+        }
+      ],
+      "answer": "box_office",
+      "options": [
+        {
+          "key": "oscar_nominations",
+          "label": "Oscar nominations",
+          "values": [
+            "6",
+            "10",
+            "9",
+            "13",
+            "1"
+          ],
+          "ranks": [
+            2,
+            4,
+            3,
+            5,
+            1
+          ]
+        },
+        {
+          "key": "release_year",
+          "label": "Release year",
+          "values": [
+            "1959",
+            "1962",
+            "2013",
+            "1939",
+            "2005"
+          ],
+          "ranks": [
+            2,
+            3,
+            5,
+            1,
+            4
+          ]
+        },
+        {
+          "key": "runtime",
+          "label": "Running time",
+          "values": [
+            "120 min",
+            "216 min",
+            "133 min",
+            "238 min",
+            "140 min"
+          ],
+          "ranks": [
+            1,
+            4,
+            2,
+            5,
+            3
+          ]
+        },
+        {
+          "key": "oscar_wins",
+          "label": "Oscars won",
+          "values": [
+            "1",
+            "7",
+            "3",
+            "8",
+            "0"
+          ],
+          "ranks": [
+            2,
+            4,
+            3,
+            5,
+            1
+          ]
+        },
+        {
+          "key": "box_office",
+          "label": "Box office (US$)",
+          "values": [
+            "$25M",
+            "$45.7M",
+            "$188M",
+            "$402M",
+            "$906M"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "number": 75
     }
   ]
 }
