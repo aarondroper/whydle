@@ -9780,6 +9780,151 @@
         }
       ],
       "number": 75
+    },
+    {
+      "id": "113319631d40",
+      "category": "Dinosaurs",
+      "items": [
+        {
+          "label": "Argentinosaurus",
+          "qid": "Q130859",
+          "url": "https://www.wikidata.org/wiki/Q130859"
+        },
+        {
+          "label": "Compsognathus",
+          "qid": "Q130880",
+          "url": "https://www.wikidata.org/wiki/Q130880"
+        },
+        {
+          "label": "Dilophosaurus",
+          "qid": "Q271710",
+          "url": "https://www.wikidata.org/wiki/Q271710"
+        },
+        {
+          "label": "Spinosaurus",
+          "qid": "Q130966",
+          "url": "https://www.wikidata.org/wiki/Q130966"
+        },
+        {
+          "label": "Triceratops",
+          "qid": "Q14384",
+          "url": "https://www.wikidata.org/wiki/Q14384"
+        }
+      ],
+      "answer": "fossil_finds",
+      "options": [
+        {
+          "key": "weight",
+          "label": "Weight",
+          "values": [
+            "70 tonnes",
+            "3 kg",
+            "400 kg",
+            "7.4 tonnes",
+            "10 tonnes"
+          ],
+          "ranks": [
+            5,
+            1,
+            2,
+            3,
+            4
+          ],
+          "source": {
+            "note": "Natural History Museum, London: Dino Directory",
+            "url": "https://www.nhm.ac.uk/discover/dino-directory/argentinosaurus.html"
+          }
+        },
+        {
+          "key": "length",
+          "label": "Length",
+          "values": [
+            "35 m",
+            "70 cm",
+            "7 m",
+            "14 m",
+            "9 m"
+          ],
+          "ranks": [
+            5,
+            1,
+            2,
+            4,
+            3
+          ],
+          "source": {
+            "note": "Natural History Museum, London: Dino Directory",
+            "url": "https://www.nhm.ac.uk/discover/dino-directory/argentinosaurus.html"
+          }
+        },
+        {
+          "key": "fossil_finds",
+          "label": "Fossil finds on record",
+          "values": [
+            "1",
+            "4",
+            "14",
+            "44",
+            "166"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "source": {
+            "note": "Paleobiology Database (CC BY 4.0)",
+            "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Argentinosaurus"
+          }
+        },
+        {
+          "key": "named_year",
+          "label": "Year it was named",
+          "values": [
+            "1993",
+            "1861",
+            "1970",
+            "1915",
+            "1889"
+          ],
+          "ranks": [
+            5,
+            1,
+            4,
+            3,
+            2
+          ],
+          "source": {
+            "note": "Paleobiology Database (CC BY 4.0)",
+            "url": "https://paleobiodb.org/classic/checkTaxonInfo?taxon_name=Argentinosaurus"
+          }
+        },
+        {
+          "key": "lived_mya",
+          "label": "How long ago it lived",
+          "values": [
+            "90M years ago",
+            "143M years ago",
+            "184M years ago",
+            "96.5M years ago",
+            "67M years ago"
+          ],
+          "ranks": [
+            2,
+            4,
+            5,
+            3,
+            1
+          ],
+          "source": {
+            "note": "Natural History Museum, London: Dino Directory",
+            "url": "https://www.nhm.ac.uk/discover/dino-directory/argentinosaurus.html"
+          }
+        }
+      ],
+      "number": 76
     }
   ]
 }
