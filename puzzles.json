@@ -10305,6 +10305,141 @@
         }
       ],
       "number": 79
+    },
+    {
+      "id": "fd061ce09fe9",
+      "category": "The 8,000-metre peaks",
+      "items": [
+        {
+          "label": "Annapurna I",
+          "qid": "Q16466024",
+          "url": "https://www.wikidata.org/wiki/Q16466024"
+        },
+        {
+          "label": "Mount Everest",
+          "qid": "Q513",
+          "url": "https://www.wikidata.org/wiki/Q513"
+        },
+        {
+          "label": "Manaslu",
+          "qid": "Q170070",
+          "url": "https://www.wikidata.org/wiki/Q170070"
+        },
+        {
+          "label": "Dhaulagiri",
+          "qid": "Q165440",
+          "url": "https://www.wikidata.org/wiki/Q165440"
+        },
+        {
+          "label": "Shishapangma",
+          "qid": "Q105124",
+          "url": "https://www.wikidata.org/wiki/Q105124"
+        }
+      ],
+      "answer": "first_ascent",
+      "options": [
+        {
+          "key": "deaths",
+          "label": "Climbers who died (1950–2012)",
+          "values": [
+            "61",
+            "223",
+            "65",
+            "69",
+            "25"
+          ],
+          "ranks": [
+            2,
+            5,
+            3,
+            4,
+            1
+          ],
+          "source": {
+            "note": "Jurgalski (8000ers.com) via The Economist, 1950 to March 2012",
+            "url": "https://en.wikipedia.org/w/index.php?title=Eight-thousander&oldid=1373504596"
+          }
+        },
+        {
+          "key": "prominence",
+          "label": "Prominence",
+          "values": [
+            "2,984 m",
+            "8,849 m",
+            "3,092 m",
+            "3,357 m",
+            "2,897 m"
+          ],
+          "ranks": [
+            2,
+            5,
+            3,
+            4,
+            1
+          ],
+          "hint": "How far it rises above the lowest pass to a higher mountain"
+        },
+        {
+          "key": "longitude",
+          "label": "How far east (from the prime meridian)",
+          "values": [
+            "83.8° E",
+            "86.9° E",
+            "84.6° E",
+            "83.5° E",
+            "85.8° E"
+          ],
+          "ranks": [
+            2,
+            5,
+            3,
+            1,
+            4
+          ],
+          "hint": "The prime meridian runs through London; places west of it count as below zero"
+        },
+        {
+          "key": "first_ascent",
+          "label": "Year first climbed",
+          "values": [
+            "1950",
+            "1953",
+            "1956",
+            "1960",
+            "1964"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "ascents",
+          "label": "Successful climbs (1950–2012)",
+          "values": [
+            "191",
+            "5,656",
+            "661",
+            "448",
+            "302"
+          ],
+          "ranks": [
+            1,
+            5,
+            4,
+            3,
+            2
+          ],
+          "source": {
+            "note": "Jurgalski (8000ers.com) via The Economist, 1950 to March 2012",
+            "url": "https://en.wikipedia.org/w/index.php?title=Eight-thousander&oldid=1373504596"
+          }
+        }
+      ],
+      "number": 80
     }
   ]
 }
