@@ -10440,6 +10440,131 @@
         }
       ],
       "number": 80
+    },
+    {
+      "id": "20ca508772ba",
+      "category": "Rivers",
+      "items": [
+        {
+          "label": "Tigris",
+          "qid": "Q35591",
+          "url": "https://www.wikidata.org/wiki/Q35591"
+        },
+        {
+          "label": "Syr Darya",
+          "qid": "Q483159",
+          "url": "https://www.wikidata.org/wiki/Q483159"
+        },
+        {
+          "label": "Yukon River",
+          "qid": "Q104437",
+          "url": "https://www.wikidata.org/wiki/Q104437"
+        },
+        {
+          "label": "Ob",
+          "qid": "Q973",
+          "url": "https://www.wikidata.org/wiki/Q973"
+        },
+        {
+          "label": "Niger River",
+          "qid": "Q3542",
+          "url": "https://www.wikidata.org/wiki/Q3542"
+        }
+      ],
+      "answer": "length",
+      "options": [
+        {
+          "key": "countries",
+          "label": "Number of countries it flows through",
+          "values": [
+            "3",
+            "4",
+            "2",
+            "1",
+            "5"
+          ],
+          "ranks": [
+            3,
+            4,
+            2,
+            1,
+            5
+          ]
+        },
+        {
+          "key": "discharge",
+          "label": "Water flow",
+          "values": [
+            "1,014 m³/s",
+            "703 m³/s",
+            "6,428 m³/s",
+            "12,492 m³/s",
+            "8,630 m³/s"
+          ],
+          "ranks": [
+            2,
+            1,
+            3,
+            5,
+            4
+          ]
+        },
+        {
+          "key": "basin_area",
+          "label": "Drainage basin area",
+          "values": [
+            "375,000 km²",
+            "219,000 km²",
+            "832,000 km²",
+            "2.99M km²",
+            "2.12M km²"
+          ],
+          "ranks": [
+            2,
+            1,
+            3,
+            5,
+            4
+          ]
+        },
+        {
+          "key": "length",
+          "label": "Length",
+          "values": [
+            "1,850 km",
+            "2,212 km",
+            "3,190 km",
+            "3,650 km",
+            "4,180 km"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "tributaries",
+          "label": "Tributaries (as listed on Wikidata)",
+          "values": [
+            "23",
+            "11",
+            "49",
+            "247",
+            "20"
+          ],
+          "ranks": [
+            3,
+            1,
+            4,
+            5,
+            2
+          ]
+        }
+      ],
+      "number": 81
     }
   ]
 }
