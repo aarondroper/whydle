@@ -10565,6 +10565,153 @@
         }
       ],
       "number": 81
+    },
+    {
+      "id": "f011e4047d52",
+      "category": "Animals",
+      "items": [
+        {
+          "label": "Wild turkey",
+          "qid": "Q26844",
+          "url": "https://www.wikidata.org/wiki/Q26844"
+        },
+        {
+          "label": "Dog",
+          "qid": "Q26972265",
+          "url": "https://www.wikidata.org/wiki/Q26972265"
+        },
+        {
+          "label": "American black bear",
+          "qid": "Q122783",
+          "url": "https://www.wikidata.org/wiki/Q122783"
+        },
+        {
+          "label": "Indian rhinoceros",
+          "qid": "Q47910",
+          "url": "https://www.wikidata.org/wiki/Q47910"
+        },
+        {
+          "label": "Raven",
+          "qid": "Q25357",
+          "url": "https://www.wikidata.org/wiki/Q25357"
+        }
+      ],
+      "answer": "max_lifespan",
+      "options": [
+        {
+          "key": "weight",
+          "label": "Adult weight",
+          "values": [
+            "6.05 kg",
+            "40 kg",
+            "154 kg",
+            "1.6 tonnes",
+            "1.04 kg"
+          ],
+          "ranks": [
+            2,
+            3,
+            4,
+            5,
+            1
+          ],
+          "source": {
+            "note": "AnAge Build 15, Human Ageing Genomic Resources (CC BY 3.0)",
+            "url": "https://genomics.senescence.info/species/entry.php?species=Meleagris_gallopavo"
+          }
+        },
+        {
+          "key": "gestation",
+          "label": "Time from pregnancy (or egg) to birth",
+          "values": [
+            "28 days",
+            "63 days",
+            "70 days",
+            "479 days",
+            "19 days"
+          ],
+          "ranks": [
+            2,
+            3,
+            4,
+            5,
+            1
+          ],
+          "hint": "Days pregnant, or days an egg takes to hatch",
+          "source": {
+            "note": "AnAge Build 15, Human Ageing Genomic Resources (CC BY 3.0)",
+            "url": "https://genomics.senescence.info/species/entry.php?species=Meleagris_gallopavo"
+          }
+        },
+        {
+          "key": "litter_size",
+          "label": "Babies per litter or clutch (average)",
+          "values": [
+            "11",
+            "6",
+            "2",
+            "1",
+            "5"
+          ],
+          "ranks": [
+            5,
+            4,
+            2,
+            1,
+            3
+          ],
+          "hint": "How many are born, or eggs laid, at one time",
+          "source": {
+            "note": "AnAge Build 15, Human Ageing Genomic Resources (CC BY 3.0)",
+            "url": "https://genomics.senescence.info/species/entry.php?species=Meleagris_gallopavo"
+          }
+        },
+        {
+          "key": "max_lifespan",
+          "label": "Longest recorded lifespan",
+          "values": [
+            "13 years",
+            "27 years",
+            "34 years",
+            "44 years",
+            "69 years"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "source": {
+            "note": "AnAge Build 15, Human Ageing Genomic Resources (CC BY 3.0)",
+            "url": "https://genomics.senescence.info/species/entry.php?species=Meleagris_gallopavo"
+          }
+        },
+        {
+          "key": "maturity",
+          "label": "Age females can first breed",
+          "values": [
+            "0.8 years",
+            "1.4 years",
+            "3.5 years",
+            "4.6 years",
+            "3 years"
+          ],
+          "ranks": [
+            1,
+            2,
+            4,
+            5,
+            3
+          ],
+          "source": {
+            "note": "AnAge Build 15, Human Ageing Genomic Resources (CC BY 3.0)",
+            "url": "https://genomics.senescence.info/species/entry.php?species=Meleagris_gallopavo"
+          }
+        }
+      ],
+      "number": 82
     }
   ]
 }
