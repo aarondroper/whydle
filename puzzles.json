@@ -10712,6 +10712,133 @@
         }
       ],
       "number": 82
+    },
+    {
+      "id": "fc5b8b1f2cfd",
+      "category": "Stars",
+      "items": [
+        {
+          "label": "Tau Ceti",
+          "qid": "Q15820",
+          "url": "https://www.wikidata.org/wiki/Q15820"
+        },
+        {
+          "label": "Arcturus",
+          "qid": "Q12985",
+          "url": "https://www.wikidata.org/wiki/Q12985"
+        },
+        {
+          "label": "Altair",
+          "qid": "Q12975",
+          "url": "https://www.wikidata.org/wiki/Q12975"
+        },
+        {
+          "label": "Vega",
+          "qid": "Q3427",
+          "url": "https://www.wikidata.org/wiki/Q3427"
+        },
+        {
+          "label": "Polaris",
+          "qid": "Q12980",
+          "url": "https://www.wikidata.org/wiki/Q12980"
+        }
+      ],
+      "answer": "mass",
+      "options": [
+        {
+          "key": "temperature",
+          "label": "Surface temperature",
+          "values": [
+            "5,356 K",
+            "4,251 K",
+            "7,377 K",
+            "9,550 K",
+            "6,206 K"
+          ],
+          "ranks": [
+            2,
+            1,
+            4,
+            5,
+            3
+          ]
+        },
+        {
+          "key": "mass",
+          "label": "Mass",
+          "values": [
+            "0.783 × Sun",
+            "1.3 × Sun",
+            "1.7 × Sun",
+            "2.14 × Sun",
+            "6 × Sun"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "distance",
+          "label": "Distance from Earth",
+          "values": [
+            "11.9 light-years",
+            "36.7 light-years",
+            "17 light-years",
+            "25 light-years",
+            "432 light-years"
+          ],
+          "ranks": [
+            1,
+            4,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "key": "luminosity",
+          "label": "Brightness (luminosity)",
+          "values": [
+            "0.52 × Sun",
+            "215 × Sun",
+            "10.7 × Sun",
+            "40.1 × Sun",
+            "2,200 × Sun"
+          ],
+          "ranks": [
+            1,
+            4,
+            2,
+            3,
+            5
+          ],
+          "hint": "Total light it gives off, compared with the Sun"
+        },
+        {
+          "key": "magnitude",
+          "label": "Apparent magnitude",
+          "values": [
+            "3.5",
+            "-0.05",
+            "0.76",
+            "0.03",
+            "2.02"
+          ],
+          "ranks": [
+            5,
+            1,
+            3,
+            2,
+            4
+          ],
+          "hint": "How bright it looks from Earth; lower numbers are brighter"
+        }
+      ],
+      "number": 83
     }
   ]
 }
