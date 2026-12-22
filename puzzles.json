@@ -10839,6 +10839,133 @@
         }
       ],
       "number": 83
+    },
+    {
+      "id": "feb47dd8e831",
+      "category": "Actors",
+      "items": [
+        {
+          "label": "Nicole Kidman",
+          "qid": "Q37459",
+          "url": "https://www.wikidata.org/wiki/Q37459"
+        },
+        {
+          "label": "Marlon Brando",
+          "qid": "Q34012",
+          "url": "https://www.wikidata.org/wiki/Q34012"
+        },
+        {
+          "label": "Arnold Schwarzenegger",
+          "qid": "Q2685",
+          "url": "https://www.wikidata.org/wiki/Q2685"
+        },
+        {
+          "label": "Helen Mirren",
+          "qid": "Q349391",
+          "url": "https://www.wikidata.org/wiki/Q349391"
+        },
+        {
+          "label": "Sean Connery",
+          "qid": "Q4573",
+          "url": "https://www.wikidata.org/wiki/Q4573"
+        }
+      ],
+      "answer": "birth_latitude",
+      "options": [
+        {
+          "key": "birth_longitude",
+          "label": "How far east they were born (from the prime meridian)",
+          "values": [
+            "157.9° W",
+            "95.9° W",
+            "15.4° E",
+            "0.2° W",
+            "3.2° W"
+          ],
+          "ranks": [
+            1,
+            2,
+            5,
+            4,
+            3
+          ],
+          "hint": "The prime meridian runs through London; places west of it count as below zero"
+        },
+        {
+          "key": "oscar_nominations",
+          "label": "Oscar nominations",
+          "values": [
+            "5",
+            "8",
+            "0",
+            "4",
+            "1"
+          ],
+          "ranks": [
+            4,
+            5,
+            1,
+            3,
+            2
+          ]
+        },
+        {
+          "key": "birth_latitude",
+          "label": "How far north they were born (from the equator)",
+          "values": [
+            "21.3° N",
+            "41.3° N",
+            "47.1° N",
+            "51.5° N",
+            "55.9° N"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "hint": "Places south of the equator count as below zero"
+        },
+        {
+          "key": "birth_year",
+          "label": "Year born",
+          "values": [
+            "1967",
+            "1924",
+            "1947",
+            "1945",
+            "1930"
+          ],
+          "ranks": [
+            5,
+            1,
+            4,
+            3,
+            2
+          ]
+        },
+        {
+          "key": "career_start",
+          "label": "Year their career began",
+          "values": [
+            "1983",
+            "1944",
+            "1969",
+            "1966",
+            "1954"
+          ],
+          "ranks": [
+            5,
+            1,
+            4,
+            3,
+            2
+          ]
+        }
+      ],
+      "number": 84
     }
   ]
 }
