@@ -10966,6 +10966,131 @@
         }
       ],
       "number": 84
+    },
+    {
+      "id": "189d66f21683",
+      "category": "Chemical elements",
+      "items": [
+        {
+          "label": "Oxygen",
+          "qid": "Q629",
+          "url": "https://www.wikidata.org/wiki/Q629"
+        },
+        {
+          "label": "Sodium",
+          "qid": "Q658",
+          "url": "https://www.wikidata.org/wiki/Q658"
+        },
+        {
+          "label": "Uranium",
+          "qid": "Q1098",
+          "url": "https://www.wikidata.org/wiki/Q1098"
+        },
+        {
+          "label": "Titanium",
+          "qid": "Q716",
+          "url": "https://www.wikidata.org/wiki/Q716"
+        },
+        {
+          "label": "Platinum",
+          "qid": "Q880",
+          "url": "https://www.wikidata.org/wiki/Q880"
+        }
+      ],
+      "answer": "melting_point",
+      "options": [
+        {
+          "key": "atomic_number",
+          "label": "Atomic number",
+          "values": [
+            "8",
+            "11",
+            "92",
+            "22",
+            "78"
+          ],
+          "ranks": [
+            1,
+            2,
+            5,
+            3,
+            4
+          ]
+        },
+        {
+          "key": "discovery_year",
+          "label": "Year discovered",
+          "values": [
+            "1774",
+            "1807",
+            "1789",
+            "1791",
+            "1557"
+          ],
+          "ranks": [
+            2,
+            5,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "key": "boiling_point",
+          "label": "Boiling point",
+          "values": [
+            "-183 °C",
+            "883 °C",
+            "3,930 °C",
+            "3,287 °C",
+            "3,827 °C"
+          ],
+          "ranks": [
+            1,
+            2,
+            5,
+            3,
+            4
+          ]
+        },
+        {
+          "key": "melting_point",
+          "label": "Melting point",
+          "values": [
+            "-218 °C",
+            "98 °C",
+            "1,134 °C",
+            "1,668 °C",
+            "1,768 °C"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "mass",
+          "label": "Atomic mass",
+          "values": [
+            "16 u",
+            "23 u",
+            "238 u",
+            "47.9 u",
+            "195 u"
+          ],
+          "ranks": [
+            1,
+            2,
+            5,
+            3,
+            4
+          ]
+        }
+      ],
+      "number": 85
     }
   ]
 }
