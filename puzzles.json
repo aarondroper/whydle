@@ -11091,6 +11091,131 @@
         }
       ],
       "number": 85
+    },
+    {
+      "id": "e75f8a08afaf",
+      "category": "US states",
+      "items": [
+        {
+          "label": "Wyoming",
+          "qid": "Q1214",
+          "url": "https://www.wikidata.org/wiki/Q1214"
+        },
+        {
+          "label": "Montana",
+          "qid": "Q1212",
+          "url": "https://www.wikidata.org/wiki/Q1212"
+        },
+        {
+          "label": "Utah",
+          "qid": "Q829",
+          "url": "https://www.wikidata.org/wiki/Q829"
+        },
+        {
+          "label": "Massachusetts",
+          "qid": "Q771",
+          "url": "https://www.wikidata.org/wiki/Q771"
+        },
+        {
+          "label": "Florida",
+          "qid": "Q812",
+          "url": "https://www.wikidata.org/wiki/Q812"
+        }
+      ],
+      "answer": "population",
+      "options": [
+        {
+          "key": "density",
+          "label": "Population density",
+          "values": [
+            "2.28 per km²",
+            "2.84 per km²",
+            "15 per km²",
+            "257 per km²",
+            "126 per km²"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            5,
+            4
+          ]
+        },
+        {
+          "key": "population",
+          "label": "Population",
+          "values": [
+            "576,851",
+            "1.08M",
+            "3.27M",
+            "7.03M",
+            "21.5M"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "highest_point",
+          "label": "Height of its highest point",
+          "values": [
+            "4,207 m",
+            "3,904 m",
+            "4,123 m",
+            "1,064 m",
+            "105 m"
+          ],
+          "ranks": [
+            5,
+            3,
+            4,
+            2,
+            1
+          ]
+        },
+        {
+          "key": "statehood_year",
+          "label": "Year it joined the US",
+          "values": [
+            "1890",
+            "1889",
+            "1896",
+            "1788",
+            "1845"
+          ],
+          "ranks": [
+            4,
+            3,
+            5,
+            1,
+            2
+          ]
+        },
+        {
+          "key": "water_share",
+          "label": "Share of its area that's water",
+          "values": [
+            "0.74%",
+            "1.02%",
+            "3.21%",
+            "26.1%",
+            "18.5%"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            5,
+            4
+          ]
+        }
+      ],
+      "number": 86
     }
   ]
 }
