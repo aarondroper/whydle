@@ -11341,6 +11341,135 @@
         }
       ],
       "number": 87
+    },
+    {
+      "id": "7579b697176d",
+      "category": "Mountains",
+      "items": [
+        {
+          "label": "Mount Erebus",
+          "qid": "Q188982",
+          "url": "https://www.wikidata.org/wiki/Q188982"
+        },
+        {
+          "label": "Aconcagua",
+          "qid": "Q39739",
+          "url": "https://www.wikidata.org/wiki/Q39739"
+        },
+        {
+          "label": "Chimborazo",
+          "qid": "Q14081",
+          "url": "https://www.wikidata.org/wiki/Q14081"
+        },
+        {
+          "label": "Mauna Kea",
+          "qid": "Q131230",
+          "url": "https://www.wikidata.org/wiki/Q131230"
+        },
+        {
+          "label": "Ben Nevis",
+          "qid": "Q104674",
+          "url": "https://www.wikidata.org/wiki/Q104674"
+        }
+      ],
+      "answer": "latitude",
+      "options": [
+        {
+          "key": "elevation",
+          "label": "Height above sea level",
+          "values": [
+            "3,794 m",
+            "6,962 m",
+            "6,263 m",
+            "4,207 m",
+            "1,345 m"
+          ],
+          "ranks": [
+            2,
+            5,
+            4,
+            3,
+            1
+          ]
+        },
+        {
+          "key": "latitude",
+          "label": "How far north (from the equator)",
+          "values": [
+            "77.5° S",
+            "32.7° S",
+            "1.5° S",
+            "19.8° N",
+            "56.8° N"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "hint": "Places south of the equator count as below zero"
+        },
+        {
+          "key": "isolation",
+          "label": "Distance to the nearest higher ground",
+          "values": [
+            "121 km",
+            "16,533 km",
+            "846 km",
+            "3,947 km",
+            "739 km"
+          ],
+          "ranks": [
+            1,
+            5,
+            3,
+            4,
+            2
+          ],
+          "hint": "How far you'd go to find anywhere higher than its summit"
+        },
+        {
+          "key": "prominence",
+          "label": "Prominence",
+          "values": [
+            "3,794 m",
+            "6,962 m",
+            "4,122 m",
+            "4,207 m",
+            "1,345 m"
+          ],
+          "ranks": [
+            2,
+            5,
+            3,
+            4,
+            1
+          ],
+          "hint": "How far it rises above the lowest pass to a higher mountain"
+        },
+        {
+          "key": "longitude",
+          "label": "How far east (from the prime meridian)",
+          "values": [
+            "167.3° E",
+            "70.0° W",
+            "78.8° W",
+            "155.5° W",
+            "5.0° W"
+          ],
+          "ranks": [
+            5,
+            3,
+            2,
+            1,
+            4
+          ],
+          "hint": "The prime meridian runs through London; places west of it count as below zero"
+        }
+      ],
+      "number": 88
     }
   ]
 }
