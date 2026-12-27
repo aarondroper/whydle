@@ -11470,6 +11470,131 @@
         }
       ],
       "number": 88
+    },
+    {
+      "id": "7cac181b28d7",
+      "category": "Films",
+      "items": [
+        {
+          "label": "Citizen Kane",
+          "qid": "Q24815",
+          "url": "https://www.wikidata.org/wiki/Q24815"
+        },
+        {
+          "label": "Batman Begins",
+          "qid": "Q166262",
+          "url": "https://www.wikidata.org/wiki/Q166262"
+        },
+        {
+          "label": "Spider-Man",
+          "qid": "Q484442",
+          "url": "https://www.wikidata.org/wiki/Q484442"
+        },
+        {
+          "label": "Casablanca",
+          "qid": "Q132689",
+          "url": "https://www.wikidata.org/wiki/Q132689"
+        },
+        {
+          "label": "The Wolf of Wall Street",
+          "qid": "Q1392744",
+          "url": "https://www.wikidata.org/wiki/Q1392744"
+        }
+      ],
+      "answer": "director_age",
+      "options": [
+        {
+          "key": "director_age",
+          "label": "Director's age at release",
+          "values": [
+            "25 years",
+            "34 years",
+            "42 years",
+            "55 years",
+            "71 years"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "oscar_nominations",
+          "label": "Oscar nominations",
+          "values": [
+            "9",
+            "1",
+            "2",
+            "8",
+            "5"
+          ],
+          "ranks": [
+            5,
+            1,
+            2,
+            4,
+            3
+          ]
+        },
+        {
+          "key": "director_birth_year",
+          "label": "Director's birth year",
+          "values": [
+            "1915",
+            "1970",
+            "1959",
+            "1886",
+            "1942"
+          ],
+          "ranks": [
+            2,
+            5,
+            4,
+            1,
+            3
+          ]
+        },
+        {
+          "key": "budget",
+          "label": "Budget (US$)",
+          "values": [
+            "$839,727",
+            "$150M",
+            "$139M",
+            "$950,000",
+            "$100M"
+          ],
+          "ranks": [
+            1,
+            5,
+            4,
+            2,
+            3
+          ]
+        },
+        {
+          "key": "release_year",
+          "label": "Release year",
+          "values": [
+            "1941",
+            "2005",
+            "2002",
+            "1942",
+            "2013"
+          ],
+          "ranks": [
+            1,
+            4,
+            3,
+            2,
+            5
+          ]
+        }
+      ],
+      "number": 89
     }
   ]
 }
