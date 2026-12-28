@@ -11595,6 +11595,133 @@
         }
       ],
       "number": 89
+    },
+    {
+      "id": "70f3a5c0f774",
+      "category": "US presidents",
+      "items": [
+        {
+          "label": "Barack Obama",
+          "qid": "Q76",
+          "url": "https://www.wikidata.org/wiki/Q76"
+        },
+        {
+          "label": "Richard Nixon",
+          "qid": "Q9588",
+          "url": "https://www.wikidata.org/wiki/Q9588"
+        },
+        {
+          "label": "Gerald Ford",
+          "qid": "Q9582",
+          "url": "https://www.wikidata.org/wiki/Q9582"
+        },
+        {
+          "label": "James K. Polk",
+          "qid": "Q11891",
+          "url": "https://www.wikidata.org/wiki/Q11891"
+        },
+        {
+          "label": "Theodore Roosevelt",
+          "qid": "Q33866",
+          "url": "https://www.wikidata.org/wiki/Q33866"
+        }
+      ],
+      "answer": "birth_longitude",
+      "options": [
+        {
+          "key": "children",
+          "label": "Number of children",
+          "values": [
+            "2",
+            "3",
+            "4",
+            "0",
+            "6"
+          ],
+          "ranks": [
+            2,
+            3,
+            4,
+            1,
+            5
+          ]
+        },
+        {
+          "key": "age_took_office",
+          "label": "Age when they first took office",
+          "values": [
+            "47 years",
+            "56 years",
+            "61 years",
+            "49 years",
+            "42 years"
+          ],
+          "ranks": [
+            2,
+            4,
+            5,
+            3,
+            1
+          ]
+        },
+        {
+          "key": "took_office",
+          "label": "Year they first took office",
+          "values": [
+            "2009",
+            "1969",
+            "1974",
+            "1845",
+            "1901"
+          ],
+          "ranks": [
+            5,
+            3,
+            4,
+            1,
+            2
+          ]
+        },
+        {
+          "key": "birth_longitude",
+          "label": "How far east they were born (from the prime meridian)",
+          "values": [
+            "157.8° W",
+            "117.8° W",
+            "96.0° W",
+            "80.9° W",
+            "74.0° W"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "hint": "The prime meridian runs through London; places west of it count as below zero"
+        },
+        {
+          "key": "birth_latitude",
+          "label": "How far north they were born (from the equator)",
+          "values": [
+            "21.3° N",
+            "33.9° N",
+            "41.2° N",
+            "35.1° N",
+            "40.7° N"
+          ],
+          "ranks": [
+            1,
+            2,
+            5,
+            3,
+            4
+          ],
+          "hint": "Places south of the equator count as below zero"
+        }
+      ],
+      "number": 90
     }
   ]
 }
