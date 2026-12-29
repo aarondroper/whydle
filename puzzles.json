@@ -11722,6 +11722,151 @@
         }
       ],
       "number": 90
+    },
+    {
+      "id": "f4041f0ac105",
+      "category": "Fruit & veg",
+      "items": [
+        {
+          "label": "Pear",
+          "qid": "Q13099586",
+          "url": "https://www.wikidata.org/wiki/Q13099586"
+        },
+        {
+          "label": "Lime",
+          "qid": "Q13195",
+          "url": "https://www.wikidata.org/wiki/Q13195"
+        },
+        {
+          "label": "Zucchini",
+          "qid": "Q7533",
+          "url": "https://www.wikidata.org/wiki/Q7533"
+        },
+        {
+          "label": "Potato",
+          "qid": "Q10998",
+          "url": "https://www.wikidata.org/wiki/Q10998"
+        },
+        {
+          "label": "Pea",
+          "qid": "Q29472543",
+          "url": "https://www.wikidata.org/wiki/Q29472543"
+        }
+      ],
+      "answer": "protein",
+      "options": [
+        {
+          "key": "sugar",
+          "label": "Sugar per 100 g",
+          "values": [
+            "9.75 g",
+            "1.69 g",
+            "2.5 g",
+            "0.82 g",
+            "5.67 g"
+          ],
+          "ranks": [
+            5,
+            2,
+            3,
+            1,
+            4
+          ],
+          "source": {
+            "note": "USDA FoodData Central, SR Legacy (public domain)",
+            "url": "https://fdc.nal.usda.gov/food-details/169118/nutrients"
+          }
+        },
+        {
+          "key": "water",
+          "label": "Water content per 100 g",
+          "values": [
+            "84 g",
+            "88.3 g",
+            "94.8 g",
+            "79.3 g",
+            "78.9 g"
+          ],
+          "ranks": [
+            3,
+            4,
+            5,
+            2,
+            1
+          ],
+          "source": {
+            "note": "USDA FoodData Central, SR Legacy (public domain)",
+            "url": "https://fdc.nal.usda.gov/food-details/169118/nutrients"
+          }
+        },
+        {
+          "key": "protein",
+          "label": "Protein per 100 g",
+          "values": [
+            "0.36 g",
+            "0.7 g",
+            "1.21 g",
+            "2.05 g",
+            "5.42 g"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "source": {
+            "note": "USDA FoodData Central, SR Legacy (public domain)",
+            "url": "https://fdc.nal.usda.gov/food-details/169118/nutrients"
+          }
+        },
+        {
+          "key": "calories",
+          "label": "Calories per 100 g",
+          "values": [
+            "57 kcal",
+            "30 kcal",
+            "17 kcal",
+            "77 kcal",
+            "81 kcal"
+          ],
+          "ranks": [
+            3,
+            2,
+            1,
+            4,
+            5
+          ],
+          "source": {
+            "note": "USDA FoodData Central, SR Legacy (public domain)",
+            "url": "https://fdc.nal.usda.gov/food-details/169118/nutrients"
+          }
+        },
+        {
+          "key": "fibre",
+          "label": "Fibre per 100 g",
+          "values": [
+            "3.1 g",
+            "2.8 g",
+            "1 g",
+            "2.1 g",
+            "5.7 g"
+          ],
+          "ranks": [
+            4,
+            3,
+            1,
+            2,
+            5
+          ],
+          "source": {
+            "note": "USDA FoodData Central, SR Legacy (public domain)",
+            "url": "https://fdc.nal.usda.gov/food-details/169118/nutrients"
+          }
+        }
+      ],
+      "number": 91
     }
   ]
 }
