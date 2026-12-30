@@ -11867,6 +11867,133 @@
         }
       ],
       "number": 91
+    },
+    {
+      "id": "f714cd4214c6",
+      "category": "Cities",
+      "items": [
+        {
+          "label": "Rio de Janeiro",
+          "qid": "Q8678",
+          "url": "https://www.wikidata.org/wiki/Q8678"
+        },
+        {
+          "label": "Nairobi",
+          "qid": "Q3870",
+          "url": "https://www.wikidata.org/wiki/Q3870"
+        },
+        {
+          "label": "Mexico City",
+          "qid": "Q1489",
+          "url": "https://www.wikidata.org/wiki/Q1489"
+        },
+        {
+          "label": "Tokyo",
+          "qid": "Q1490",
+          "url": "https://www.wikidata.org/wiki/Q1490"
+        },
+        {
+          "label": "Berlin",
+          "qid": "Q64",
+          "url": "https://www.wikidata.org/wiki/Q64"
+        }
+      ],
+      "answer": "latitude",
+      "options": [
+        {
+          "key": "founding_year",
+          "label": "Year founded",
+          "values": [
+            "1565",
+            "1899",
+            "1521",
+            "1868",
+            "1244"
+          ],
+          "ranks": [
+            3,
+            5,
+            2,
+            4,
+            1
+          ]
+        },
+        {
+          "key": "latitude",
+          "label": "How far north (from the equator)",
+          "values": [
+            "22.9° S",
+            "1.3° S",
+            "19.4° N",
+            "35.7° N",
+            "52.5° N"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "hint": "Places south of the equator count as below zero"
+        },
+        {
+          "key": "area",
+          "label": "Area",
+          "values": [
+            "1,260 km²",
+            "696 km²",
+            "1,485 km²",
+            "2,194 km²",
+            "891 km²"
+          ],
+          "ranks": [
+            3,
+            1,
+            4,
+            5,
+            2
+          ]
+        },
+        {
+          "key": "longitude",
+          "label": "How far east (from the prime meridian)",
+          "values": [
+            "43.2° W",
+            "36.8° E",
+            "99.1° W",
+            "139.7° E",
+            "13.4° E"
+          ],
+          "ranks": [
+            2,
+            4,
+            1,
+            5,
+            3
+          ],
+          "hint": "The prime meridian runs through London; places west of it count as below zero"
+        },
+        {
+          "key": "elevation",
+          "label": "Elevation",
+          "values": [
+            "31 m",
+            "1,661 m",
+            "2,240 m",
+            "6 m",
+            "34 m"
+          ],
+          "ranks": [
+            2,
+            4,
+            5,
+            1,
+            3
+          ]
+        }
+      ],
+      "number": 92
     }
   ]
 }
