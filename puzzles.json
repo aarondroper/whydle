@@ -11994,6 +11994,131 @@
         }
       ],
       "number": 92
+    },
+    {
+      "id": "609f0408dd2d",
+      "category": "TV shows",
+      "items": [
+        {
+          "label": "Blackadder",
+          "qid": "Q49019",
+          "url": "https://www.wikidata.org/wiki/Q49019"
+        },
+        {
+          "label": "Game of Thrones",
+          "qid": "Q23572",
+          "url": "https://www.wikidata.org/wiki/Q23572"
+        },
+        {
+          "label": "Gilmore Girls",
+          "qid": "Q193462",
+          "url": "https://www.wikidata.org/wiki/Q193462"
+        },
+        {
+          "label": "I Love Lucy",
+          "qid": "Q181943",
+          "url": "https://www.wikidata.org/wiki/Q181943"
+        },
+        {
+          "label": "Baywatch",
+          "qid": "Q223320",
+          "url": "https://www.wikidata.org/wiki/Q223320"
+        }
+      ],
+      "answer": "episodes",
+      "options": [
+        {
+          "key": "episode_length",
+          "label": "Length of an episode",
+          "values": [
+            "30 min",
+            "66 min",
+            "42 min",
+            "24 min",
+            "45 min"
+          ],
+          "ranks": [
+            2,
+            5,
+            3,
+            1,
+            4
+          ]
+        },
+        {
+          "key": "episodes",
+          "label": "Number of episodes",
+          "values": [
+            "27",
+            "73",
+            "153",
+            "181",
+            "242"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "last_aired",
+          "label": "Year it ended",
+          "values": [
+            "1989",
+            "2019",
+            "2007",
+            "1957",
+            "2001"
+          ],
+          "ranks": [
+            2,
+            5,
+            4,
+            1,
+            3
+          ]
+        },
+        {
+          "key": "first_aired",
+          "label": "Year it first aired",
+          "values": [
+            "1983",
+            "2011",
+            "2000",
+            "1951",
+            "1989"
+          ],
+          "ranks": [
+            2,
+            5,
+            4,
+            1,
+            3
+          ]
+        },
+        {
+          "key": "seasons",
+          "label": "Number of seasons",
+          "values": [
+            "4",
+            "8",
+            "7",
+            "6",
+            "11"
+          ],
+          "ranks": [
+            1,
+            4,
+            3,
+            2,
+            5
+          ]
+        }
+      ],
+      "number": 93
     }
   ]
 }
