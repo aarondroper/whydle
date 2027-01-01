@@ -12119,6 +12119,133 @@
         }
       ],
       "number": 93
+    },
+    {
+      "id": "5f710f8eaa2f",
+      "category": "Lakes",
+      "items": [
+        {
+          "label": "Kati Thanda–Lake Eyre",
+          "qid": "Q179970",
+          "url": "https://www.wikidata.org/wiki/Q179970"
+        },
+        {
+          "label": "Khanka",
+          "qid": "Q201843",
+          "url": "https://www.wikidata.org/wiki/Q201843"
+        },
+        {
+          "label": "Lake Lugano",
+          "qid": "Q14418",
+          "url": "https://www.wikidata.org/wiki/Q14418"
+        },
+        {
+          "label": "Lake Victoria",
+          "qid": "Q5505",
+          "url": "https://www.wikidata.org/wiki/Q5505"
+        },
+        {
+          "label": "Lake Manasarovar",
+          "qid": "Q233627",
+          "url": "https://www.wikidata.org/wiki/Q233627"
+        }
+      ],
+      "answer": "elevation",
+      "options": [
+        {
+          "key": "depth",
+          "label": "Maximum depth",
+          "values": [
+            "6 m",
+            "11 m",
+            "288 m",
+            "83 m",
+            "90 m"
+          ],
+          "ranks": [
+            1,
+            2,
+            5,
+            3,
+            4
+          ]
+        },
+        {
+          "key": "elevation",
+          "label": "Surface elevation",
+          "values": [
+            "-15 m",
+            "69 m",
+            "271 m",
+            "1,133 m",
+            "4,556 m"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "area",
+          "label": "Area",
+          "values": [
+            "9,300 km²",
+            "4,190 km²",
+            "48.7 km²",
+            "68,100 km²",
+            "395 km²"
+          ],
+          "ranks": [
+            4,
+            3,
+            1,
+            5,
+            2
+          ]
+        },
+        {
+          "key": "latitude",
+          "label": "How far north (from the equator)",
+          "values": [
+            "28.7° S",
+            "45.0° N",
+            "46.0° N",
+            "1.0° S",
+            "30.7° N"
+          ],
+          "ranks": [
+            1,
+            4,
+            5,
+            2,
+            3
+          ],
+          "hint": "Places south of the equator count as below zero"
+        },
+        {
+          "key": "longitude",
+          "label": "How far east (from the prime meridian)",
+          "values": [
+            "137.2° E",
+            "132.4° E",
+            "9.0° E",
+            "33.0° E",
+            "81.5° E"
+          ],
+          "ranks": [
+            5,
+            4,
+            1,
+            2,
+            3
+          ],
+          "hint": "The prime meridian runs through London; places west of it count as below zero"
+        }
+      ],
+      "number": 94
     }
   ]
 }
