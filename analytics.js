@@ -50,7 +50,7 @@ export function sourceFromVisit(search, referrer, ownHost) {
 
 // storage: localStorage-like. send: (payload) => void. history: the game's existing
 // progress, used so players from before analytics existed aren't counted as new:
-//   { hasPlayed(): bool, started(n): bool }  (a puzzle guessed on, solved(n): solved on its own day)
+//   { hasPlayed(): bool, started(n): bool }  (a puzzle guessed on, solved(n): finished on its own day)
 export function createAnalytics({ enabled = true, storage, send, source = "direct", history }) {
   const read = () => {
     try {
@@ -128,7 +128,7 @@ export function createAnalytics({ enabled = true, storage, send, source = "direc
       });
     },
 
-    // The puzzle was solved (the only way to finish). Only counted if it was started
+    // The puzzle was finished: "solved", or "missed" (out of guesses). Only counted if it was started
     // as the daily puzzle, so archive plays never count and completed <= started.
     trackPuzzleCompleted(number, outcome = "solved") {
       guarded(() => {

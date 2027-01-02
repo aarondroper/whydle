@@ -90,7 +90,7 @@
         },
         {
           "key": "birth_longitude",
-          "label": "How far east they were born (from the prime meridian)",
+          "label": "How far east of the prime meridian they were born",
           "values": [
             "151.2° E",
             "122.0° W",
@@ -104,8 +104,7 @@
             3,
             4,
             2
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "birth_year",
@@ -363,7 +362,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "46.8° N",
             "54.6° N",
@@ -377,12 +376,11 @@
             2,
             1,
             5
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "8.2° E",
             "2.0° W",
@@ -396,8 +394,7 @@
             4,
             1,
             5
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         }
       ],
       "number": 3
@@ -758,7 +755,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "41.9° N",
             "51.5° N",
@@ -772,8 +769,7 @@
             2,
             5,
             1
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         }
       ],
       "number": 6
@@ -957,7 +953,7 @@
       "options": [
         {
           "key": "origin_latitude",
-          "label": "How far north they formed (from the equator)",
+          "label": "How far north of the equator they formed",
           "values": [
             "51.5° N",
             "34.1° N",
@@ -971,8 +967,7 @@
             4,
             1,
             5
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "formed_year",
@@ -994,7 +989,7 @@
         },
         {
           "key": "origin_longitude",
-          "label": "How far east they formed (from the prime meridian)",
+          "label": "How far east of the prime meridian they formed",
           "values": [
             "0.0° W",
             "118.2° W",
@@ -1008,8 +1003,7 @@
             3,
             5,
             2
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "first_hit_year",
@@ -1128,7 +1122,7 @@
         },
         {
           "key": "birth_latitude",
-          "label": "How far north they were born (from the equator)",
+          "label": "How far north of the equator they were born",
           "values": [
             "40.7° N",
             "38.3° N",
@@ -1142,12 +1136,11 @@
             4,
             5,
             3
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "birth_longitude",
-          "label": "How far east they were born (from the prime meridian)",
+          "label": "How far east of the prime meridian they were born",
           "values": [
             "74.0° W",
             "85.7° W",
@@ -1161,8 +1154,7 @@
             4,
             5,
             3
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "oscar_wins",
@@ -1401,7 +1393,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "76.0° W",
             "8.0° W",
@@ -1415,8 +1407,7 @@
             3,
             4,
             5
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "hdi",
@@ -1528,7 +1519,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "4.8° E",
             "0.2° E",
@@ -1542,12 +1533,11 @@
             2,
             5,
             4
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "52.3° N",
             "51.9° N",
@@ -1561,8 +1551,7 @@
             3,
             1,
             2
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "opened_year",
@@ -1637,7 +1626,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "52.6° N",
             "48.9° N",
@@ -1651,8 +1640,7 @@
             2,
             1,
             5
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "length",
@@ -1692,7 +1680,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "2.5° W",
             "2.3° E",
@@ -1706,8 +1694,7 @@
             2,
             1,
             4
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         }
       ],
       "number": 13
@@ -1746,7 +1733,7 @@
       "options": [
         {
           "key": "birth_longitude",
-          "label": "How far east they were born (from the prime meridian)",
+          "label": "How far east of the prime meridian they were born",
           "values": [
             "5.7° E",
             "13.0° E",
@@ -1760,8 +1747,7 @@
             3,
             1,
             2
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "death_year",
@@ -1819,7 +1805,7 @@
         },
         {
           "key": "death_longitude",
-          "label": "How far east they died (from the prime meridian)",
+          "label": "How far east of the prime meridian they died",
           "values": [
             "1.1° E",
             "16.4° E",
@@ -1833,8 +1819,7 @@
             2,
             1,
             4
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         }
       ],
       "number": 14
@@ -2040,7 +2025,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "86.7° E",
             "86.9° E",
@@ -2054,8 +2039,7 @@
             2,
             5,
             1
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "ascents",
@@ -2211,7 +2195,7 @@
         },
         {
           "key": "hq_longitude",
-          "label": "How far east its headquarters are (from the prime meridian)",
+          "label": "How far east of the prime meridian its headquarters are",
           "values": [
             "87.6° W",
             "73.7° W",
@@ -2225,8 +2209,7 @@
             4,
             2,
             1
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "revenue",
@@ -2283,7 +2266,7 @@
       "options": [
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "4.5° W",
             "10.7° E",
@@ -2297,8 +2280,7 @@
             5,
             2,
             1
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "elevation",
@@ -2356,7 +2338,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "57.3° N",
             "45.6° N",
@@ -2370,8 +2352,7 @@
             2,
             1,
             3
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         }
       ],
       "number": 18
@@ -2859,7 +2840,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "36.5° S",
             "47.4° N",
@@ -2873,8 +2854,7 @@
             1,
             5,
             3
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         }
       ],
       "number": 22
@@ -2931,7 +2911,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "43.0° N",
             "45.5° N",
@@ -2945,8 +2925,7 @@
             5,
             2,
             1
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "statehood_year",
@@ -3093,7 +3072,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "14.2° E",
             "25.4° E",
@@ -3107,8 +3086,7 @@
             2,
             1,
             4
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "elevation",
@@ -3383,7 +3361,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "33.0° S",
             "9.4° S",
@@ -3397,8 +3375,7 @@
             3,
             4,
             5
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         }
       ],
       "number": 26
@@ -3742,7 +3719,7 @@
         },
         {
           "key": "birth_longitude",
-          "label": "How far east they were born (from the prime meridian)",
+          "label": "How far east of the prime meridian they were born",
           "values": [
             "71.1° W",
             "84.5° W",
@@ -3756,12 +3733,11 @@
             3,
             1,
             4
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "birth_latitude",
-          "label": "How far north they were born (from the equator)",
+          "label": "How far north of the equator they were born",
           "values": [
             "42.3° N",
             "39.1° N",
@@ -3775,8 +3751,7 @@
             1,
             4,
             3
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         }
       ],
       "number": 29
@@ -3815,7 +3790,7 @@
       "options": [
         {
           "key": "stadium_latitude",
-          "label": "How far north they play (from the equator)",
+          "label": "How far north of the equator they play",
           "values": [
             "51.6° N",
             "41.4° N",
@@ -3829,8 +3804,7 @@
             4,
             3,
             1
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "capacity",
@@ -3888,7 +3862,7 @@
         },
         {
           "key": "stadium_longitude",
-          "label": "How far east they play (from the prime meridian)",
+          "label": "How far east of the prime meridian they play",
           "values": [
             "0.1° W",
             "2.1° E",
@@ -3902,8 +3876,7 @@
             5,
             4,
             1
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         }
       ],
       "number": 30
@@ -3942,7 +3915,7 @@
       "options": [
         {
           "key": "birth_longitude",
-          "label": "How far east they were born (from the prime meridian)",
+          "label": "How far east of the prime meridian they were born",
           "values": [
             "5.7° E",
             "84.4° W",
@@ -3956,8 +3929,7 @@
             1,
             5,
             4
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "death_year",
@@ -3979,7 +3951,7 @@
         },
         {
           "key": "birth_latitude",
-          "label": "How far north they were born (from the equator)",
+          "label": "How far north of the equator they were born",
           "values": [
             "48.4° N",
             "33.8° N",
@@ -3993,8 +3965,7 @@
             4,
             2,
             1
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "age_at_death",
@@ -4232,7 +4203,7 @@
         },
         {
           "key": "birth_longitude",
-          "label": "How far east they were born (from the prime meridian)",
+          "label": "How far east of the prime meridian they were born",
           "values": [
             "74.0° W",
             "80.2° W",
@@ -4246,12 +4217,11 @@
             2,
             5,
             1
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "birth_latitude",
-          "label": "How far north they were born (from the equator)",
+          "label": "How far north of the equator they were born",
           "values": [
             "40.7° N",
             "25.8° N",
@@ -4265,8 +4235,7 @@
             4,
             5,
             2
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "birth_year",
@@ -4540,7 +4509,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "51.5° N",
             "30.0° N",
@@ -4554,12 +4523,11 @@
             4,
             1,
             2
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "0.1° W",
             "31.2° E",
@@ -4573,8 +4541,7 @@
             5,
             2,
             4
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         }
       ],
       "number": 35
@@ -5315,7 +5282,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "80.7° W",
             "83.4° W",
@@ -5329,12 +5296,11 @@
             3,
             2,
             1
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "25.3° N",
             "35.6° N",
@@ -5348,8 +5314,7 @@
             3,
             4,
             5
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         }
       ],
       "number": 41
@@ -5567,7 +5532,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "43.1° N",
             "40.3° N",
@@ -5581,12 +5546,11 @@
             4,
             1,
             5
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "12.1° E",
             "45.3° E",
@@ -5600,8 +5564,7 @@
             1,
             3,
             5
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         }
       ],
       "number": 43
@@ -5805,7 +5768,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "72.7° W",
             "80.5° W",
@@ -5819,8 +5782,7 @@
             4,
             2,
             1
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "highest_point",
@@ -6199,7 +6161,7 @@
         },
         {
           "key": "birth_latitude",
-          "label": "How far north they were born (from the equator)",
+          "label": "How far north of the equator they were born",
           "values": [
             "39.5° N",
             "51.5° N",
@@ -6213,12 +6175,11 @@
             5,
             1,
             3
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "birth_longitude",
-          "label": "How far east they were born (from the prime meridian)",
+          "label": "How far east of the prime meridian they were born",
           "values": [
             "91.8° W",
             "0.1° W",
@@ -6232,12 +6193,11 @@
             3,
             4,
             5
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "death_latitude",
-          "label": "How far north they died (from the equator)",
+          "label": "How far north of the equator they died",
           "values": [
             "41.3° N",
             "46.5° N",
@@ -6251,8 +6211,7 @@
             5,
             1,
             2
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         }
       ],
       "number": 48
@@ -6313,7 +6272,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "86.9° E",
             "76.6° E",
@@ -6327,12 +6286,11 @@
             3,
             1,
             4
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "28.0° N",
             "35.8° N",
@@ -6346,8 +6304,7 @@
             3,
             5,
             2
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "deaths",
@@ -6681,7 +6638,7 @@
       "options": [
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "56.8° N",
             "6.1° N",
@@ -6695,8 +6652,7 @@
             2,
             1,
             4
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "prominence",
@@ -6738,7 +6694,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "5.0° W",
             "116.6° E",
@@ -6752,8 +6708,7 @@
             3,
             1,
             4
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "elevation",
@@ -6977,7 +6932,7 @@
         },
         {
           "key": "origin_longitude",
-          "label": "How far east they formed (from the prime meridian)",
+          "label": "How far east of the prime meridian they formed",
           "values": [
             "122.3° W",
             "118.1° W",
@@ -6991,12 +6946,11 @@
             3,
             4,
             5
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "origin_latitude",
-          "label": "How far north they formed (from the equator)",
+          "label": "How far north of the equator they formed",
           "values": [
             "47.6° N",
             "33.9° N",
@@ -7010,8 +6964,7 @@
             2,
             5,
             1
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "formed_year",
@@ -7126,7 +7079,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "122.5° W",
             "74.0° W",
@@ -7140,8 +7093,7 @@
             3,
             4,
             5
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "height",
@@ -7163,7 +7115,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "37.8° N",
             "40.7° N",
@@ -7177,8 +7129,7 @@
             5,
             4,
             1
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         }
       ],
       "number": 55
@@ -7235,7 +7186,7 @@
         },
         {
           "key": "birth_longitude",
-          "label": "How far east they were born (from the prime meridian)",
+          "label": "How far east of the prime meridian they were born",
           "values": [
             "145.0° E",
             "80.8° W",
@@ -7249,8 +7200,7 @@
             2,
             3,
             4
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "career_start",
@@ -7272,7 +7222,7 @@
         },
         {
           "key": "birth_latitude",
-          "label": "How far north they were born (from the equator)",
+          "label": "How far north of the equator they were born",
           "values": [
             "37.8° S",
             "33.7° N",
@@ -7286,8 +7236,7 @@
             3,
             4,
             5
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "birth_year",
@@ -7344,7 +7293,7 @@
       "options": [
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "2.3° E",
             "74.0° W",
@@ -7358,8 +7307,7 @@
             1,
             5,
             4
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "built_year",
@@ -7417,7 +7365,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "48.9° N",
             "40.7° N",
@@ -7431,8 +7379,7 @@
             3,
             1,
             5
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         }
       ],
       "number": 57
@@ -7471,7 +7418,7 @@
       "options": [
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "9.0° N",
             "29.0° S",
@@ -7485,8 +7432,7 @@
             4,
             1,
             5
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "fertility",
@@ -7759,7 +7705,7 @@
         },
         {
           "key": "hq_latitude",
-          "label": "How far north its headquarters are (from the equator)",
+          "label": "How far north of the equator its headquarters are",
           "values": [
             "37.3° N",
             "37.4° N",
@@ -7773,8 +7719,7 @@
             1,
             5,
             4
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "net_income",
@@ -7867,7 +7812,7 @@
         },
         {
           "key": "birth_longitude",
-          "label": "How far east they were born (from the prime meridian)",
+          "label": "How far east of the prime meridian they were born",
           "values": [
             "81.4° W",
             "74.0° W",
@@ -7881,8 +7826,7 @@
             4,
             1,
             2
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "children",
@@ -7993,7 +7937,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "71.1° W",
             "72.9° W",
@@ -8007,8 +7951,7 @@
             4,
             2,
             1
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "endowment",
@@ -8030,7 +7973,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "42.4° N",
             "41.3° N",
@@ -8044,8 +7987,7 @@
             4,
             2,
             1
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "founded_year",
@@ -8267,7 +8209,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "34.1° N",
             "34.6° S",
@@ -8281,8 +8223,7 @@
             5,
             2,
             4
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "elevation",
@@ -8322,7 +8263,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "118.2° W",
             "58.4° W",
@@ -8336,8 +8277,7 @@
             3,
             4,
             5
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         }
       ],
       "number": 64
@@ -8376,7 +8316,7 @@
       "options": [
         {
           "key": "death_latitude",
-          "label": "How far north they died (from the equator)",
+          "label": "How far north of the equator they died",
           "values": [
             "16.0° S",
             "51.5° N",
@@ -8390,12 +8330,11 @@
             4,
             1,
             3
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "birth_latitude",
-          "label": "How far north they were born (from the equator)",
+          "label": "How far north of the equator they were born",
           "values": [
             "41.9° N",
             "51.8° N",
@@ -8409,12 +8348,11 @@
             2,
             1,
             5
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "death_longitude",
-          "label": "How far east they died (from the prime meridian)",
+          "label": "How far east of the prime meridian they died",
           "values": [
             "5.7° W",
             "0.2° W",
@@ -8428,8 +8366,7 @@
             1,
             5,
             2
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "birth_year",
@@ -8685,7 +8622,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "81.6° W",
             "111.7° W",
@@ -8699,8 +8636,7 @@
             4,
             5,
             1
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "highest_point",
@@ -8722,7 +8658,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "28.1° N",
             "34.3° N",
@@ -8736,8 +8672,7 @@
             3,
             4,
             5
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         }
       ],
       "number": 67
@@ -8939,7 +8874,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "17.7° S",
             "19.0° N",
@@ -8953,8 +8888,7 @@
             1,
             5,
             2
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "population",
@@ -8976,7 +8910,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "149.5° W",
             "71.0° W",
@@ -8990,8 +8924,7 @@
             3,
             4,
             5
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "density",
@@ -9048,7 +8981,7 @@
       "options": [
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "47.2° N",
             "28.7° S",
@@ -9062,8 +8995,7 @@
             4,
             2,
             5
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "volume",
@@ -9085,7 +9017,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "8.7° E",
             "137.2° E",
@@ -9099,8 +9031,7 @@
             1,
             3,
             4
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "area",
@@ -9479,7 +9410,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "10.7° E",
             "101.0° E",
@@ -9493,8 +9424,7 @@
             2,
             3,
             5
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "area",
@@ -9595,7 +9525,7 @@
         },
         {
           "key": "host_latitude",
-          "label": "How far north the host city is (from the equator)",
+          "label": "How far north of the equator the host city is",
           "values": [
             "52.4° N",
             "51.5° N",
@@ -9609,8 +9539,7 @@
             3,
             1,
             2
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "sports",
@@ -9636,7 +9565,7 @@
         },
         {
           "key": "host_longitude",
-          "label": "How far east the host city is (from the prime meridian)",
+          "label": "How far east of the prime meridian the host city is",
           "values": [
             "4.9° E",
             "0.1° W",
@@ -9650,8 +9579,7 @@
             3,
             1,
             5
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         }
       ],
       "number": 74
@@ -9996,7 +9924,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "37.6° N",
             "51.9° N",
@@ -10010,12 +9938,11 @@
             3,
             2,
             1
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "122.4° W",
             "0.2° E",
@@ -10029,8 +9956,7 @@
             3,
             4,
             5
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "opened_year",
@@ -10231,7 +10157,7 @@
         },
         {
           "key": "birth_latitude",
-          "label": "How far north they were born (from the equator)",
+          "label": "How far north of the equator they were born",
           "values": [
             "52.2° N",
             "49.8° N",
@@ -10245,8 +10171,7 @@
             2,
             1,
             4
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "birth_year",
@@ -10268,7 +10193,7 @@
         },
         {
           "key": "birth_longitude",
-          "label": "How far east they were born (from the prime meridian)",
+          "label": "How far east of the prime meridian they were born",
           "values": [
             "1.7° W",
             "6.6° E",
@@ -10282,8 +10207,7 @@
             1,
             2,
             4
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "death_year",
@@ -10381,7 +10305,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "83.8° E",
             "86.9° E",
@@ -10395,8 +10319,7 @@
             3,
             1,
             4
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "first_ascent",
@@ -10874,7 +10797,7 @@
       "options": [
         {
           "key": "birth_longitude",
-          "label": "How far east they were born (from the prime meridian)",
+          "label": "How far east of the prime meridian they were born",
           "values": [
             "157.9° W",
             "95.9° W",
@@ -10888,8 +10811,7 @@
             5,
             4,
             3
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "oscar_nominations",
@@ -10911,7 +10833,7 @@
         },
         {
           "key": "birth_latitude",
-          "label": "How far north they were born (from the equator)",
+          "label": "How far north of the equator they were born",
           "values": [
             "21.3° N",
             "41.3° N",
@@ -10925,8 +10847,7 @@
             3,
             4,
             5
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "birth_year",
@@ -11394,7 +11315,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "77.5° S",
             "32.7° S",
@@ -11408,8 +11329,7 @@
             3,
             4,
             5
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "isolation",
@@ -11451,7 +11371,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "167.3° E",
             "70.0° W",
@@ -11465,8 +11385,7 @@
             2,
             1,
             4
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         }
       ],
       "number": 88
@@ -11684,7 +11603,7 @@
         },
         {
           "key": "birth_longitude",
-          "label": "How far east they were born (from the prime meridian)",
+          "label": "How far east of the prime meridian they were born",
           "values": [
             "157.8° W",
             "117.8° W",
@@ -11698,12 +11617,11 @@
             3,
             4,
             5
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "birth_latitude",
-          "label": "How far north they were born (from the equator)",
+          "label": "How far north of the equator they were born",
           "values": [
             "21.3° N",
             "33.9° N",
@@ -11717,8 +11635,7 @@
             5,
             3,
             4
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         }
       ],
       "number": 90
@@ -11920,7 +11837,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "22.9° S",
             "1.3° S",
@@ -11934,8 +11851,7 @@
             3,
             4,
             5
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "area",
@@ -11957,7 +11873,7 @@
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "43.2° W",
             "36.8° E",
@@ -11971,8 +11887,7 @@
             1,
             5,
             3
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         },
         {
           "key": "elevation",
@@ -12208,7 +12123,7 @@
         },
         {
           "key": "latitude",
-          "label": "How far north (from the equator)",
+          "label": "How far north of the equator",
           "values": [
             "28.7° S",
             "45.0° N",
@@ -12222,12 +12137,11 @@
             5,
             2,
             3
-          ],
-          "hint": "Places south of the equator count as below zero"
+          ]
         },
         {
           "key": "longitude",
-          "label": "How far east (from the prime meridian)",
+          "label": "How far east of the prime meridian",
           "values": [
             "137.2° E",
             "132.4° E",
@@ -12241,11 +12155,135 @@
             1,
             2,
             3
-          ],
-          "hint": "The prime meridian runs through London; places west of it count as below zero"
+          ]
         }
       ],
       "number": 94
+    },
+    {
+      "id": "34376029e891",
+      "category": "Actors",
+      "items": [
+        {
+          "label": "Dustin Hoffman",
+          "qid": "Q42930",
+          "url": "https://www.wikidata.org/wiki/Q42930"
+        },
+        {
+          "label": "Robin Williams",
+          "qid": "Q83338",
+          "url": "https://www.wikidata.org/wiki/Q83338"
+        },
+        {
+          "label": "Anne Hathaway",
+          "qid": "Q36301",
+          "url": "https://www.wikidata.org/wiki/Q36301"
+        },
+        {
+          "label": "Cillian Murphy",
+          "qid": "Q202589",
+          "url": "https://www.wikidata.org/wiki/Q202589"
+        },
+        {
+          "label": "Bruce Willis",
+          "qid": "Q2680",
+          "url": "https://www.wikidata.org/wiki/Q2680"
+        }
+      ],
+      "answer": "birth_longitude",
+      "options": [
+        {
+          "key": "birth_latitude",
+          "label": "How far north of the equator they were born",
+          "values": [
+            "34.1° N",
+            "41.9° N",
+            "40.7° N",
+            "51.9° N",
+            "49.7° N"
+          ],
+          "ranks": [
+            1,
+            3,
+            2,
+            5,
+            4
+          ]
+        },
+        {
+          "key": "career_start",
+          "label": "Year their career began",
+          "values": [
+            "1967",
+            "1972",
+            "1999",
+            "1995",
+            "1979"
+          ],
+          "ranks": [
+            1,
+            2,
+            5,
+            4,
+            3
+          ]
+        },
+        {
+          "key": "birth_longitude",
+          "label": "How far east of the prime meridian they were born",
+          "values": [
+            "118.2° W",
+            "87.6° W",
+            "73.9° W",
+            "8.4° W",
+            "7.3° E"
+          ],
+          "ranks": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "key": "oscar_nominations",
+          "label": "Oscar nominations",
+          "values": [
+            "7",
+            "4",
+            "2",
+            "1",
+            "0"
+          ],
+          "ranks": [
+            5,
+            4,
+            3,
+            2,
+            1
+          ]
+        },
+        {
+          "key": "birth_year",
+          "label": "Year born",
+          "values": [
+            "1937",
+            "1951",
+            "1982",
+            "1976",
+            "1955"
+          ],
+          "ranks": [
+            1,
+            2,
+            5,
+            4,
+            3
+          ]
+        }
+      ],
+      "number": 95
     }
   ]
 }

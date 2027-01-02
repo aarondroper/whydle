@@ -1,5 +1,7 @@
-import { guess, inSentence, isStruckOut, matchesOrder, newGame, resultRow, shareText, tries } from "./game.js";
-import { computeStats, dateOfPuzzle, localIsoDate, msUntilTomorrow, puzzleNumber } from "./daily.js";
+import {
+  guess, guessesLeft, inSentence, isOver, isStruckOut, matchesOrder, progressRow, restoreGame, resultRow, shareText, tries,
+} from "./game.js";
+import { MISSED, computeStats, dateOfPuzzle, localIsoDate, msUntilTomorrow, puzzleNumber } from "./daily.js";
 import { createAnalytics, httpSend, privacySignalOn, sourceFromVisit } from "./analytics.js";
 
 const STORAGE_KEY = "whydle-progress-v1";
@@ -20,7 +22,7 @@ let today = 0; // today's puzzle number (0 or less before launch)
 let current = null; // the puzzle on screen
 let game = null;
 let selected = null; // option chosen but not yet locked in
-let viewing = null; // after solving: whose values are shown
+let viewing = null; // once the game is over: whose values are shown
 let message = "";
 let countdownTimer = null;
 let analytics = null; // anonymous aggregate counts (D-041); null until the page has started
@@ -126,10 +128,10 @@ function isDaily(number) {
 
 function open(number) {
   current = puzzleByNumber(number);
-  game = newGame(current);
-  for (const key of progress.games[number]?.guesses ?? []) game = guess(game, key);
+  game = restoreGame(current, progress.games[number]?.guesses ?? []);
+  recordDaily(); // a game left with three wrong guesses under the old rules ends here
   selected = null;
-  viewing = game.solved ? current.answer : null;
+  viewing = isOver(game) ? current.answer : null;
   message = "";
   const url = new URL(location.href);
   if (number === defaultNumber()) url.searchParams.delete("p");
@@ -140,6 +142,18 @@ function open(number) {
 
 // ---------- actions ----------
 
+// Only a puzzle finished on its own day counts toward stats and streaks.
+function recordDaily() {
+  if (!isOver(game) || !isDaily(current.number) || progress.daily[current.number] !== undefined) return;
+  progress.daily[current.number] = game.solved ? tries(game) : MISSED;
+  saveProgress();
+}
+
+function guessesLeftText() {
+  const left = guessesLeft(game);
+  return left === 1 ? "Last guess!" : `${left} guesses left.`;
+}
+
 function lockIn() {
   if (!selected) return;
   const option = current.options.find((candidate) => candidate.key === selected);
@@ -147,22 +161,21 @@ function lockIn() {
   game = guess(game, selected);
   if (daily) analytics.trackPuzzleStarted(current.number);
   progress.games[current.number] = { guesses: game.guesses };
-  if (game.solved) {
+  if (isOver(game)) {
     viewing = current.answer;
     message = "";
-    // Only a puzzle finished on its own day counts toward stats and streaks.
-    if (daily) progress.daily[current.number] = tries(game);
+    recordDaily();
   } else {
-    message = `Not ${inSentence(option.label)}. Try again.`;
+    message = `Not ${inSentence(option.label)}. ${guessesLeftText()}`;
   }
   saveProgress();
   selected = null;
   render();
   // Counted after the game state is saved and drawn; may match a puzzle started before midnight.
-  if (game.solved) analytics.trackPuzzleCompleted(current.number);
-  if (game.solved) {
-    const count = tries(game);
-    announce(`${count === 1 ? "First try!" : `Solved in ${count} tries.`} They're sorted by ${inSentence(option.label)}.`);
+  if (isOver(game)) {
+    analytics.trackPuzzleCompleted(current.number, game.solved ? "solved" : "missed");
+    const answer = current.options.find((candidate) => candidate.key === current.answer);
+    announce(`${verdictText()} They're sorted by ${inSentence(answer.label)}.`);
     app.querySelector(".result")?.focus();
   } else {
     announce(message);
@@ -196,26 +209,32 @@ async function shareResult(button) {
 
 function showStats() {
   const stats = computeStats(progress.daily, today);
-  const most = Math.max(1, ...stats.distribution);
+  const most = Math.max(1, ...stats.distribution, stats.older, stats.missed);
   const todayTries = progress.daily[today];
+  const rows = [
+    ...stats.distribution.map((count, index) => ({ label: index + 1, count, isToday: todayTries === index + 1 })),
+    // Only for players with solves from before the three-guess limit.
+    ...(stats.older ? [{ label: "4+", count: stats.older, isToday: todayTries > stats.distribution.length }] : []),
+    { label: "Missed", count: stats.missed, isToday: todayTries === MISSED },
+  ];
   statsDialog.querySelector(".stats-body").innerHTML = `
     <div class="stat-grid">
       ${statTile(stats.played, "Played")}
-      ${statTile(`${stats.firstTryPercent}%`, "First try")}
+      ${statTile(`${stats.solvedPercent}%`, "Solved")}
       ${statTile(stats.currentStreak, "Streak")}
       ${statTile(stats.maxStreak, "Best streak")}
     </div>
     <h3>Tries to solve</h3>
     <ol class="distribution">
-      ${stats.distribution
-        .map((count, index) => `
-          <li class="${todayTries === index + 1 ? "is-today" : ""}">
-            <span class="bar-label">${index + 1}</span>
+      ${rows
+        .map(({ label, count, isToday }) => `
+          <li class="${isToday ? "is-today" : ""}">
+            <span class="bar-label">${label}</span>
             <span class="bar" style="--share: ${count / most}"><span>${count}</span></span>
           </li>`)
         .join("")}
     </ol>
-    ${stats.played ? `<p class="stats-note">Average ${stats.averageTries} tries. Archive games don't count.</p>` : `<p class="stats-note">Solve today's puzzle to start your stats.</p>`}
+    ${stats.played ? `<p class="stats-note">First try ${stats.firstTryPercent}% of the time. Archive games don't count.</p>` : `<p class="stats-note">Play today's puzzle to start your stats.</p>`}
   `;
   statsDialog.showModal();
 }
@@ -228,7 +247,7 @@ function statTile(value, label) {
 
 function render() {
   clearInterval(countdownTimer);
-  const view = game.solved ? current.options.find((option) => option.key === viewing) : null;
+  const view = isOver(game) ? current.options.find((option) => option.key === viewing) : null;
   const number = current.number;
 
   app.innerHTML = `
@@ -252,7 +271,7 @@ function render() {
       </div>
       ${view ? captionHtml(view) : ""}
 
-      ${game.solved ? resultHtml() : guessingHtml()}
+      ${isOver(game) ? resultHtml() : guessingHtml()}
     </section>
   `;
 
@@ -262,7 +281,7 @@ function render() {
   app.querySelectorAll(".option").forEach((button) =>
     button.addEventListener("click", () => {
       const key = button.dataset.key;
-      if (game.solved) viewing = key;
+      if (isOver(game)) viewing = key;
       else if (!isStruckOut(game, key)) selected = selected === key ? null : key;
       render();
       app.querySelector(`.option[data-key="${key}"]`)?.focus();
@@ -316,8 +335,7 @@ function captionHtml(view) {
 }
 
 function squaresHtml() {
-  if (!game.guesses.length) return "";
-  return `<p class="tries" aria-label="${tries(game)} ${tries(game) === 1 ? "try" : "tries"} so far">${resultRow(game)}</p>`;
+  return `<p class="tries" role="img" aria-label="${guessesLeftText()}">${progressRow(game)}</p>`;
 }
 
 // The label, plus a one-line explanation for options that need one (isolation, gestation…).
@@ -338,7 +356,7 @@ function guessingHtml() {
     .join("");
   return `
     <div class="options" role="group" aria-label="Possible answers">
-      <p class="options-label">Pick the hidden order</p>
+      <p class="options-label">Pick the hidden order <span class="guesses-left">${guessesLeftText().replace(/[.!]$/, "")}</span></p>
       ${buttons}
     </div>
     <div class="actions">
@@ -349,10 +367,13 @@ function guessingHtml() {
   `;
 }
 
+function verdictText() {
+  if (!game.solved) return "Out of guesses.";
+  return tries(game) === 1 ? "First try!" : `Solved in ${tries(game)} tries.`;
+}
+
 function resultHtml() {
   const answer = current.options.find((option) => option.key === current.answer);
-  const count = tries(game);
-  const verdict = count === 1 ? "First try!" : `Solved in ${count} tries`;
   const daily = isDaily(current.number);
   const buttons = current.options
     .map((option) => {
@@ -364,7 +385,7 @@ function resultHtml() {
     .join("");
   return `
     <div class="result" tabindex="-1">
-      <p class="verdict">${verdict}</p>
+      <p class="verdict">${verdictText().replace(/\.$/, "")}</p>
       <p class="answer">They're sorted by <strong>${escapeHtml(inSentence(answer.label))}</strong>.</p>
       <p class="tries">${resultRow(game)}</p>
       <div class="result-actions">

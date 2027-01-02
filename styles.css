@@ -634,8 +634,13 @@ dialog .primary {
   margin: 0;
 }
 
+.guesses-left {
+  float: right;
+  font-weight: 400;
+}
+
 .bar-label {
-  width: 12px;
+  width: 64px;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }

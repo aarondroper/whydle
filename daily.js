@@ -30,42 +30,59 @@ export function msUntilTomorrow(now = new Date()) {
   return midnight - now;
 }
 
-// Stats from completed daily games: { [puzzleNumber]: tries }.
+// Recorded instead of a number of tries when the guesses ran out (D-043).
+export const MISSED = 0;
+
+// Stats from finished daily games: { [puzzleNumber]: tries, or MISSED }.
+// A miss counts as played and ends the streak. Solves in 4 or 5 tries date from
+// before the three-guess limit; they stay solves, counted together in ``older``.
 // Archive plays are stored elsewhere and never count here.
 export function computeStats(completed, today) {
   const numbers = Object.keys(completed).map(Number).sort((a, b) => a - b);
-  const distribution = [0, 0, 0, 0, 0];
+  const distribution = [0, 0, 0];
+  let older = 0;
+  let missed = 0;
   let totalTries = 0;
   for (const number of numbers) {
     const tries = completed[number];
-    distribution[Math.min(tries, 5) - 1] += 1;
+    if (tries === MISSED) {
+      missed += 1;
+      continue;
+    }
+    if (tries > distribution.length) older += 1;
+    else distribution[tries - 1] += 1;
     totalTries += tries;
   }
   const played = numbers.length;
+  const solved = played - missed;
 
   let maxStreak = 0;
   let run = 0;
   let previous = null;
   for (const number of numbers) {
-    run = previous !== null && number === previous + 1 ? run + 1 : 1;
+    if (completed[number] === MISSED) run = 0;
+    else run = previous !== null && number === previous + 1 ? run + 1 : 1;
     maxStreak = Math.max(maxStreak, run);
     previous = number;
   }
 
-  // The current streak survives until today's puzzle is missed: it may end
+  // The current streak survives until a day is skipped or lost: it may end
   // today (already played) or yesterday (today not yet played).
   let currentStreak = 0;
   let cursor = completed[today] !== undefined ? today : today - 1;
-  while (completed[cursor] !== undefined) {
+  while (completed[cursor] > MISSED) {
     currentStreak += 1;
     cursor -= 1;
   }
 
   return {
     played,
+    solvedPercent: played ? Math.round((solved / played) * 100) : 0,
     firstTryPercent: played ? Math.round((distribution[0] / played) * 100) : 0,
-    averageTries: played ? Math.round((totalTries / played) * 10) / 10 : 0,
+    averageTries: solved ? Math.round((totalTries / solved) * 10) / 10 : 0,
     distribution,
+    older,
+    missed,
     currentStreak,
     maxStreak,
   };
